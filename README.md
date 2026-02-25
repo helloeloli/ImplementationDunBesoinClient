@@ -10,7 +10,7 @@ Ce projet est un système de gestion d'inventaire développé en C. Il permet de
 > Elora LIAGRE <br>
 > Shreya ANGIA
 
-Groupe 5 - IUT Clermont Auvergne - BUT Informatique
+Groupe 5 - 1er Année - IUT Clermont Auvergne - BUT Informatique
 
 ## :diamond_shape_with_a_dot_inside: Fonctionnalités
 
