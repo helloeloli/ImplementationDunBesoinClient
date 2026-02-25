@@ -1,0 +1,279 @@
+\doxysection{Référence du fichier source/produit.c}
+\hypertarget{produit_8c}{}\label{produit_8c}\index{source/produit.c@{source/produit.c}}
+{\ttfamily \#include $<$stdio.\+h$>$}\newline
+{\ttfamily \#include "{}produit.\+h"{}}\newline
+Graphe des dépendances par inclusion de produit.\+c\+:
+% FIG 0
+\doxysubsubsection*{Fonctions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{produit_8c_a273495eaefc4ac9def21cc5dc4105af1}{ajout\+Produit}} (int tref\mbox{[}$\,$\mbox{]}, int tqte\mbox{[}$\,$\mbox{]}, float tprix\mbox{[}$\,$\mbox{]}, int tseuil\mbox{[}$\,$\mbox{]}, int \texorpdfstring{$\ast$}{*}tlog, int tmax, int ref, int qte, float prix, int seuil)
+\begin{DoxyCompactList}\small\item\em Ajoute un produit dans le tableau. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{produit_8c_a632d808108a9aac43cb8ec5fd1255b7b}{modif\+Prix}} (int tref\mbox{[}$\,$\mbox{]}, int ref, float tprix\mbox{[}$\,$\mbox{]}, float nv\+Prix, int \texorpdfstring{$\ast$}{*}tlog)
+\begin{DoxyCompactList}\small\item\em Modifie le prix d\textquotesingle{}un produit. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{produit_8c_a53f26fbf53de8dffb5e5bc22ea05338b}{Rech\+Tab}} (int tab\mbox{[}$\,$\mbox{]}, int tlog, int val)
+\begin{DoxyCompactList}\small\item\em Recherche un élément dans un tableau. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{produit_8c_a4b1dd9a11f6b9dac96af1fa675d59dc8}{Suppr}} (int tref\mbox{[}$\,$\mbox{]}, int tqte\mbox{[}$\,$\mbox{]}, float tprix\mbox{[}$\,$\mbox{]}, int tseuil\mbox{[}$\,$\mbox{]}, int \texorpdfstring{$\ast$}{*}tlog, int r\+Prod)
+\begin{DoxyCompactList}\small\item\em Supprime un produit du tableau. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{produit_8c_af180ba8d3aacf1a47c1c2fbed0cb22b5}{Modif\+Seuil}} (int tref\mbox{[}$\,$\mbox{]}, int tseuil\mbox{[}$\,$\mbox{]}, int nv\+Seuil, int r\+Prod, int tlog)
+\begin{DoxyCompactList}\small\item\em Modifie le seuil d\textquotesingle{}un produit. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{produit_8c_acce5cbde735e8cd5d8b52ba2b335ca99}{verif\+Seuil}} (int tqte\mbox{[}$\,$\mbox{]}, int tseuil\mbox{[}$\,$\mbox{]}, int i)
+\begin{DoxyCompactList}\small\item\em Vérifie si une commande peut être honorée en fonction du seuil. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{produit_8c_ab61c1beb90d98b1337f77af0e1520690}{commande}} (int tref\mbox{[}$\,$\mbox{]}, int tqte\mbox{[}$\,$\mbox{]}, int tlog, int ref, int qte\+Cmd, int \texorpdfstring{$\ast$}{*}valide)
+\begin{DoxyCompactList}\small\item\em Traite une commande. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{produit_8c_a991139d66c70424db985b6ac8382bf16}{verif\+Qte}} (int tqte\mbox{[}$\,$\mbox{]}, int qte\+Cmd, int i)
+\begin{DoxyCompactList}\small\item\em Vérifie si la quantité demandée est disponible. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{produit_8c_ad646f227bea27351549a7658a0354e72}{met\+AJour\+Qte}} (int tqte\mbox{[}$\,$\mbox{]}, int qte\+Cmd, int i)
+\begin{DoxyCompactList}\small\item\em Met à jour la quantité d\textquotesingle{}un produit. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{produit_8c_ab2533ac26c19346a141a30770fbb100e}{devis}} (int tref\+Cmd\mbox{[}$\,$\mbox{]}, int tqte\+Cmd\mbox{[}$\,$\mbox{]}, float tprix\+Cmd\mbox{[}$\,$\mbox{]}, float tprix\mbox{[}$\,$\mbox{]}, int \texorpdfstring{$\ast$}{*}tlog\+Cmd, int ref, int qte\+Cmd, int i, int tmax)
+\begin{DoxyCompactList}\small\item\em Gestion d\textquotesingle{}un devis. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Documentation des fonctions}
+\Hypertarget{produit_8c_a273495eaefc4ac9def21cc5dc4105af1}\label{produit_8c_a273495eaefc4ac9def21cc5dc4105af1} 
+\index{produit.c@{produit.c}!ajoutProduit@{ajoutProduit}}
+\index{ajoutProduit@{ajoutProduit}!produit.c@{produit.c}}
+\doxysubsubsection{\texorpdfstring{ajoutProduit()}{ajoutProduit()}}
+{\footnotesize\ttfamily void ajout\+Produit (\begin{DoxyParamCaption}\item[{int}]{tref\mbox{[}$\,$\mbox{]},  }\item[{int}]{tqte\mbox{[}$\,$\mbox{]},  }\item[{float}]{tprix\mbox{[}$\,$\mbox{]},  }\item[{int}]{tseuil\mbox{[}$\,$\mbox{]},  }\item[{int \texorpdfstring{$\ast$}{*}}]{tlog,  }\item[{int}]{tmax,  }\item[{int}]{ref,  }\item[{int}]{qte,  }\item[{float}]{prix,  }\item[{int}]{seuil }\end{DoxyParamCaption})}
+
+
+
+Ajoute un produit dans le tableau. 
+
+
+\begin{DoxyParams}{Paramètres}
+{\em tref} & Le tableau des références \\
+\hline
+{\em tqte} & Le tableau des quantités \\
+\hline
+{\em tprix} & Le tableau des prix \\
+\hline
+{\em tseuil} & Le tableau des seuils \\
+\hline
+{\em tlog} & Le nombre de produit dans le tableau (taille logique) \\
+\hline
+{\em tmax} & Le nombre maximum de produit dans le tableau (taille physique) \\
+\hline
+{\em ref} & La référence du produit à ajouter \\
+\hline
+{\em qte} & La quantité du produit à ajouter \\
+\hline
+{\em prix} & Le prix du produit à ajouter \\
+\hline
+{\em seuil} & Le seuil du produit à ajouter \\
+\hline
+\end{DoxyParams}
+\Hypertarget{produit_8c_ab61c1beb90d98b1337f77af0e1520690}\label{produit_8c_ab61c1beb90d98b1337f77af0e1520690} 
+\index{produit.c@{produit.c}!commande@{commande}}
+\index{commande@{commande}!produit.c@{produit.c}}
+\doxysubsubsection{\texorpdfstring{commande()}{commande()}}
+{\footnotesize\ttfamily void commande (\begin{DoxyParamCaption}\item[{int}]{tref\mbox{[}$\,$\mbox{]},  }\item[{int}]{tqte\mbox{[}$\,$\mbox{]},  }\item[{int}]{tlog,  }\item[{int}]{ref,  }\item[{int}]{qte\+Cmd,  }\item[{int \texorpdfstring{$\ast$}{*}}]{valide }\end{DoxyParamCaption})}
+
+
+
+Traite une commande. 
+
+
+\begin{DoxyParams}{Paramètres}
+{\em tref} & Le tableau des références \\
+\hline
+{\em tqte} & Le tableau des quantités \\
+\hline
+{\em tlog} & La taille logique du tableau \\
+\hline
+{\em ref} & La référence du produit commandé \\
+\hline
+{\em qte\+Cmd} & La quantité commandée \\
+\hline
+{\em valide} & Le résultat de la commande (-\/1 si la référence n\textquotesingle{}existe pas, -\/2 si la quantité est insuffisante, 0 sinon) \\
+\hline
+\end{DoxyParams}
+\Hypertarget{produit_8c_ab2533ac26c19346a141a30770fbb100e}\label{produit_8c_ab2533ac26c19346a141a30770fbb100e} 
+\index{produit.c@{produit.c}!devis@{devis}}
+\index{devis@{devis}!produit.c@{produit.c}}
+\doxysubsubsection{\texorpdfstring{devis()}{devis()}}
+{\footnotesize\ttfamily void devis (\begin{DoxyParamCaption}\item[{int}]{tref\+Cmd\mbox{[}$\,$\mbox{]},  }\item[{int}]{tqte\+Cmd\mbox{[}$\,$\mbox{]},  }\item[{float}]{tprix\+Cmd\mbox{[}$\,$\mbox{]},  }\item[{float}]{tprix\mbox{[}$\,$\mbox{]},  }\item[{int \texorpdfstring{$\ast$}{*}}]{tlog\+Cmd,  }\item[{int}]{ref,  }\item[{int}]{qte\+Cmd,  }\item[{int}]{i,  }\item[{int}]{tmax }\end{DoxyParamCaption})}
+
+
+
+Gestion d\textquotesingle{}un devis. 
+
+Cette fonction permet d\textquotesingle{}ajouter un élément au devis. Elle vérifie si la référence existe, si la quantité est valide, si le tableau de commande est plein et si le seuil est suffisant. Elle calcule le montant et ajoute les éléments au tableau de commande.
+
+
+\begin{DoxyParams}{Paramètres}
+{\em tref\+Cmd} & Le tableau des références des produits commandés \\
+\hline
+{\em tqte\+Cmd} & Le tableau des quantités des produits commandés \\
+\hline
+{\em tprix\+Cmd} & Le tableau des montants des produits commandés \\
+\hline
+{\em tprix} & Le tableau des prix des produits \\
+\hline
+{\em tlog\+Cmd} & nombre d\textquotesingle{}éléments dans le tableau de commande (taille logique) \\
+\hline
+{\em ref} & La référence du produit à commander \\
+\hline
+{\em qte\+Cmd} & La quantité du produit à commander \\
+\hline
+{\em i} & L\textquotesingle{}indice du produit à commander \\
+\hline
+{\em tmax} & La taille maximale du tableau de commande \\
+\hline
+\end{DoxyParams}
+\Hypertarget{produit_8c_ad646f227bea27351549a7658a0354e72}\label{produit_8c_ad646f227bea27351549a7658a0354e72} 
+\index{produit.c@{produit.c}!metAJourQte@{metAJourQte}}
+\index{metAJourQte@{metAJourQte}!produit.c@{produit.c}}
+\doxysubsubsection{\texorpdfstring{metAJourQte()}{metAJourQte()}}
+{\footnotesize\ttfamily void met\+AJour\+Qte (\begin{DoxyParamCaption}\item[{int}]{tqte\mbox{[}$\,$\mbox{]},  }\item[{int}]{qte\+Cmd,  }\item[{int}]{i }\end{DoxyParamCaption})}
+
+
+
+Met à jour la quantité d\textquotesingle{}un produit. 
+
+
+\begin{DoxyParams}{Paramètres}
+{\em tqte} & Le tableau des quantités \\
+\hline
+{\em qte\+Cmd} & La quantité commandée \\
+\hline
+{\em i} & L\textquotesingle{}indice du produit à mettre à jour \\
+\hline
+\end{DoxyParams}
+\Hypertarget{produit_8c_a632d808108a9aac43cb8ec5fd1255b7b}\label{produit_8c_a632d808108a9aac43cb8ec5fd1255b7b} 
+\index{produit.c@{produit.c}!modifPrix@{modifPrix}}
+\index{modifPrix@{modifPrix}!produit.c@{produit.c}}
+\doxysubsubsection{\texorpdfstring{modifPrix()}{modifPrix()}}
+{\footnotesize\ttfamily void modif\+Prix (\begin{DoxyParamCaption}\item[{int}]{tref\mbox{[}$\,$\mbox{]},  }\item[{int}]{ref,  }\item[{float}]{tprix\mbox{[}$\,$\mbox{]},  }\item[{float}]{nv\+Prix,  }\item[{int \texorpdfstring{$\ast$}{*}}]{tlog }\end{DoxyParamCaption})}
+
+
+
+Modifie le prix d\textquotesingle{}un produit. 
+
+
+\begin{DoxyParams}{Paramètres}
+{\em tref} & Le tableau des références \\
+\hline
+{\em ref} & référence du produit à modifier \\
+\hline
+{\em tprix} & Le tableau des prix \\
+\hline
+{\em nv\+Prix} & nouveau prix du produit \\
+\hline
+{\em tlog} & Le nombre de produit dans le tableau (taille logique) \\
+\hline
+\end{DoxyParams}
+\Hypertarget{produit_8c_af180ba8d3aacf1a47c1c2fbed0cb22b5}\label{produit_8c_af180ba8d3aacf1a47c1c2fbed0cb22b5} 
+\index{produit.c@{produit.c}!ModifSeuil@{ModifSeuil}}
+\index{ModifSeuil@{ModifSeuil}!produit.c@{produit.c}}
+\doxysubsubsection{\texorpdfstring{ModifSeuil()}{ModifSeuil()}}
+{\footnotesize\ttfamily void Modif\+Seuil (\begin{DoxyParamCaption}\item[{int}]{tref\mbox{[}$\,$\mbox{]},  }\item[{int}]{tseuil\mbox{[}$\,$\mbox{]},  }\item[{int}]{nv\+Seuil,  }\item[{int}]{r\+Prod,  }\item[{int}]{tlog }\end{DoxyParamCaption})}
+
+
+
+Modifie le seuil d\textquotesingle{}un produit. 
+
+
+\begin{DoxyParams}{Paramètres}
+{\em tref} & tableau des references \\
+\hline
+{\em tseuil} & tableau des seuils \\
+\hline
+{\em nv\+Seuil} & nouveau seuil du produit \\
+\hline
+{\em r\+Prod} & reference du produit dont on veux modifier le seuil \\
+\hline
+{\em tlog} & longueur du tableau \\
+\hline
+\end{DoxyParams}
+\Hypertarget{produit_8c_a53f26fbf53de8dffb5e5bc22ea05338b}\label{produit_8c_a53f26fbf53de8dffb5e5bc22ea05338b} 
+\index{produit.c@{produit.c}!RechTab@{RechTab}}
+\index{RechTab@{RechTab}!produit.c@{produit.c}}
+\doxysubsubsection{\texorpdfstring{RechTab()}{RechTab()}}
+{\footnotesize\ttfamily int Rech\+Tab (\begin{DoxyParamCaption}\item[{int}]{tab\mbox{[}$\,$\mbox{]},  }\item[{int}]{tlog,  }\item[{int}]{val }\end{DoxyParamCaption})}
+
+
+
+Recherche un élément dans un tableau. 
+
+
+\begin{DoxyParams}{Paramètres}
+{\em tab} & Le tableau dans lequel on recherche l\textquotesingle{}élément \\
+\hline
+{\em tlog} & La taille logique du tableau \\
+\hline
+{\em val} & La valeur de l\textquotesingle{}élément à rechercher \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Renvoie}
+L\textquotesingle{}indice de l\textquotesingle{}élément si il est trouvé, -\/1 sinon 
+\end{DoxyReturn}
+\Hypertarget{produit_8c_a4b1dd9a11f6b9dac96af1fa675d59dc8}\label{produit_8c_a4b1dd9a11f6b9dac96af1fa675d59dc8} 
+\index{produit.c@{produit.c}!Suppr@{Suppr}}
+\index{Suppr@{Suppr}!produit.c@{produit.c}}
+\doxysubsubsection{\texorpdfstring{Suppr()}{Suppr()}}
+{\footnotesize\ttfamily void Suppr (\begin{DoxyParamCaption}\item[{int}]{tref\mbox{[}$\,$\mbox{]},  }\item[{int}]{tqte\mbox{[}$\,$\mbox{]},  }\item[{float}]{tprix\mbox{[}$\,$\mbox{]},  }\item[{int}]{tseuil\mbox{[}$\,$\mbox{]},  }\item[{int \texorpdfstring{$\ast$}{*}}]{tlog,  }\item[{int}]{r\+Prod }\end{DoxyParamCaption})}
+
+
+
+Supprime un produit du tableau. 
+
+
+\begin{DoxyParams}{Paramètres}
+{\em tref} & tableau des references \\
+\hline
+{\em tqte} & tableau des quantites \\
+\hline
+{\em tprix} & tableau des prix \\
+\hline
+{\em tseuil} & tableau des seuils \\
+\hline
+{\em tlog} & longueur du tableau \\
+\hline
+{\em r\+Prod} & reference du produit a supprimer \\
+\hline
+\end{DoxyParams}
+\Hypertarget{produit_8c_a991139d66c70424db985b6ac8382bf16}\label{produit_8c_a991139d66c70424db985b6ac8382bf16} 
+\index{produit.c@{produit.c}!verifQte@{verifQte}}
+\index{verifQte@{verifQte}!produit.c@{produit.c}}
+\doxysubsubsection{\texorpdfstring{verifQte()}{verifQte()}}
+{\footnotesize\ttfamily int verif\+Qte (\begin{DoxyParamCaption}\item[{int}]{tqte\mbox{[}$\,$\mbox{]},  }\item[{int}]{qte\+Cmd,  }\item[{int}]{i }\end{DoxyParamCaption})}
+
+
+
+Vérifie si la quantité demandée est disponible. 
+
+
+\begin{DoxyParams}{Paramètres}
+{\em tqte} & tableau des quantités \\
+\hline
+{\em qte\+Cmd} & quantité demandée \\
+\hline
+{\em i} & l\textquotesingle{}indice du produit à vérifier \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Renvoie}
+0 si la quantité est disponible, -\/2 sinon 
+\end{DoxyReturn}
+\Hypertarget{produit_8c_acce5cbde735e8cd5d8b52ba2b335ca99}\label{produit_8c_acce5cbde735e8cd5d8b52ba2b335ca99} 
+\index{produit.c@{produit.c}!verifSeuil@{verifSeuil}}
+\index{verifSeuil@{verifSeuil}!produit.c@{produit.c}}
+\doxysubsubsection{\texorpdfstring{verifSeuil()}{verifSeuil()}}
+{\footnotesize\ttfamily int verif\+Seuil (\begin{DoxyParamCaption}\item[{int}]{tqte\mbox{[}$\,$\mbox{]},  }\item[{int}]{tseuil\mbox{[}$\,$\mbox{]},  }\item[{int}]{i }\end{DoxyParamCaption})}
+
+
+
+Vérifie si une commande peut être honorée en fonction du seuil. 
+
+
+\begin{DoxyParams}{Paramètres}
+{\em tqte} & Le tableau des quantités \\
+\hline
+{\em tseuil} & Le tableau des seuils \\
+\hline
+{\em i} & L\textquotesingle{}indice du produit à vérifier \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Renvoie}
+1 si le produit peut être honoré, 0 sinon 
+\end{DoxyReturn}

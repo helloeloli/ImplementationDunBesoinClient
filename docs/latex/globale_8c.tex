@@ -1,0 +1,202 @@
+\doxysection{Référence du fichier source/globale.c}
+\hypertarget{globale_8c}{}\label{globale_8c}\index{source/globale.c@{source/globale.c}}
+{\ttfamily \#include $<$stdio.\+h$>$}\newline
+{\ttfamily \#include "{}produit.\+h"{}}\newline
+{\ttfamily \#include "{}fichier.\+h"{}}\newline
+{\ttfamily \#include "{}globale.\+h"{}}\newline
+{\ttfamily \#include "{}affichage.\+h"{}}\newline
+Graphe des dépendances par inclusion de globale.\+c\+:
+% FIG 0
+\doxysubsubsection*{Fonctions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{globale_8c_a3a4d6f4838a5b4a5c69488a1972c045e}{globale\+Ajout\+Produit}} (int tref\mbox{[}$\,$\mbox{]}, int tqte\mbox{[}$\,$\mbox{]}, float tprix\mbox{[}$\,$\mbox{]}, int tseuil\mbox{[}$\,$\mbox{]}, int \texorpdfstring{$\ast$}{*}tlog, int tmax)
+\begin{DoxyCompactList}\small\item\em teste les valeurs et ajoute un produit dans les tableaux \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{globale_8c_a5a2594b8512b709216324f4791ee4c18}{globale\+Supp\+Produit}} (int tref\mbox{[}$\,$\mbox{]}, int tqte\mbox{[}$\,$\mbox{]}, float tprix\mbox{[}$\,$\mbox{]}, int tseuil\mbox{[}$\,$\mbox{]}, int \texorpdfstring{$\ast$}{*}tlog)
+\begin{DoxyCompactList}\small\item\em teste les valeurs et supprime un produit des tableaux \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{globale_8c_a545d280b7a06030cb92d1f090a84b091}{globale\+Modif\+Seuil}} (int tref\mbox{[}$\,$\mbox{]}, int tseuil\mbox{[}$\,$\mbox{]}, int tlog)
+\begin{DoxyCompactList}\small\item\em teste les valeurs et modifie le seuil d\textquotesingle{}un produit dans le tableau seuil \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{globale_8c_a586da17cda1b8301314f73fa87aa954b}{globale\+Modif\+Prix}} (int tref\mbox{[}$\,$\mbox{]}, float tprix\mbox{[}$\,$\mbox{]}, int tlog)
+\begin{DoxyCompactList}\small\item\em teste les valeurs et modifie le seuil d\textquotesingle{}un produit dans le tableau seuil \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{globale_8c_ab27695ae50ee7878e0c0c8d98407e4bb}{globale\+Commande}} (int tref\mbox{[}$\,$\mbox{]}, int tqte\mbox{[}$\,$\mbox{]}, int \texorpdfstring{$\ast$}{*}tlog)
+\begin{DoxyCompactList}\small\item\em Gestion d\textquotesingle{}une commande. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{globale_8c_ab62d1c016c53fcb5b589d42d3a66191c}{globale\+Aff1\+Produit}} (int tref\mbox{[}$\,$\mbox{]}, int tqte\mbox{[}$\,$\mbox{]}, float tprix\mbox{[}$\,$\mbox{]}, int tseuil\mbox{[}$\,$\mbox{]}, int tlog)
+\begin{DoxyCompactList}\small\item\em Affiche un produit spécifique en fonction de sa référence. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{globale_8c_ab75f25ab4c80e23cd4464c711fe8e26e}{globale\+Devis}} (int tref\mbox{[}$\,$\mbox{]}, int tqte\mbox{[}$\,$\mbox{]}, float tprix\mbox{[}$\,$\mbox{]}, int tlog, int tref\+Cmd\mbox{[}$\,$\mbox{]}, int tqte\+Cmd\mbox{[}$\,$\mbox{]}, float tprix\+Cmd\mbox{[}$\,$\mbox{]}, int tlog\+Cmd)
+\begin{DoxyCompactList}\small\item\em Fonction de gestion d\textquotesingle{}un devis. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{globale_8c_acab59be0a96e0be36048dfa7a6e915ba}{f\+Globale}} (void)
+\begin{DoxyCompactList}\small\item\em Fonction principale de gestion du choix de l\textquotesingle{}utilisateur et qui gère appelles toutes les fonctionnalités. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Documentation des fonctions}
+\Hypertarget{globale_8c_acab59be0a96e0be36048dfa7a6e915ba}\label{globale_8c_acab59be0a96e0be36048dfa7a6e915ba} 
+\index{globale.c@{globale.c}!fGlobale@{fGlobale}}
+\index{fGlobale@{fGlobale}!globale.c@{globale.c}}
+\doxysubsubsection{\texorpdfstring{fGlobale()}{fGlobale()}}
+{\footnotesize\ttfamily void f\+Globale (\begin{DoxyParamCaption}\item[{void}]{ }\end{DoxyParamCaption})}
+
+
+
+Fonction principale de gestion du choix de l\textquotesingle{}utilisateur et qui gère appelles toutes les fonctionnalités. 
+
+\Hypertarget{globale_8c_ab62d1c016c53fcb5b589d42d3a66191c}\label{globale_8c_ab62d1c016c53fcb5b589d42d3a66191c} 
+\index{globale.c@{globale.c}!globaleAff1Produit@{globaleAff1Produit}}
+\index{globaleAff1Produit@{globaleAff1Produit}!globale.c@{globale.c}}
+\doxysubsubsection{\texorpdfstring{globaleAff1Produit()}{globaleAff1Produit()}}
+{\footnotesize\ttfamily void globale\+Aff1\+Produit (\begin{DoxyParamCaption}\item[{int}]{tref\mbox{[}$\,$\mbox{]},  }\item[{int}]{tqte\mbox{[}$\,$\mbox{]},  }\item[{float}]{tprix\mbox{[}$\,$\mbox{]},  }\item[{int}]{tseuil\mbox{[}$\,$\mbox{]},  }\item[{int}]{tlog }\end{DoxyParamCaption})}
+
+
+
+Affiche un produit spécifique en fonction de sa référence. 
+
+
+\begin{DoxyParams}{Paramètres}
+{\em tref} & tableau des références \\
+\hline
+{\em tqte} & tableau des quantités \\
+\hline
+{\em tprix} & tableau des prix \\
+\hline
+{\em tseuil} & tableau des seuils de sécurité \\
+\hline
+{\em tlog} & longueur du tableau (taille logique) \\
+\hline
+\end{DoxyParams}
+\Hypertarget{globale_8c_a3a4d6f4838a5b4a5c69488a1972c045e}\label{globale_8c_a3a4d6f4838a5b4a5c69488a1972c045e} 
+\index{globale.c@{globale.c}!globaleAjoutProduit@{globaleAjoutProduit}}
+\index{globaleAjoutProduit@{globaleAjoutProduit}!globale.c@{globale.c}}
+\doxysubsubsection{\texorpdfstring{globaleAjoutProduit()}{globaleAjoutProduit()}}
+{\footnotesize\ttfamily void globale\+Ajout\+Produit (\begin{DoxyParamCaption}\item[{int}]{tref\mbox{[}$\,$\mbox{]},  }\item[{int}]{tqte\mbox{[}$\,$\mbox{]},  }\item[{float}]{tprix\mbox{[}$\,$\mbox{]},  }\item[{int}]{tseuil\mbox{[}$\,$\mbox{]},  }\item[{int \texorpdfstring{$\ast$}{*}}]{tlog,  }\item[{int}]{tmax }\end{DoxyParamCaption})}
+
+
+
+teste les valeurs et ajoute un produit dans les tableaux 
+
+
+\begin{DoxyParams}{Paramètres}
+{\em tref} & le tableau des références \\
+\hline
+{\em tqte} & le tableau des quantités \\
+\hline
+{\em tprix} & le tableau des prix \\
+\hline
+{\em tseuil} & le tableau des seuils \\
+\hline
+{\em tlog} & Le nombre de produit dans le tableau (taille logique) \\
+\hline
+{\em tmax} & Le nombre maximum de produit dans le tableau (taille physique) \\
+\hline
+\end{DoxyParams}
+\Hypertarget{globale_8c_ab27695ae50ee7878e0c0c8d98407e4bb}\label{globale_8c_ab27695ae50ee7878e0c0c8d98407e4bb} 
+\index{globale.c@{globale.c}!globaleCommande@{globaleCommande}}
+\index{globaleCommande@{globaleCommande}!globale.c@{globale.c}}
+\doxysubsubsection{\texorpdfstring{globaleCommande()}{globaleCommande()}}
+{\footnotesize\ttfamily void globale\+Commande (\begin{DoxyParamCaption}\item[{int}]{tref\mbox{[}$\,$\mbox{]},  }\item[{int}]{tqte\mbox{[}$\,$\mbox{]},  }\item[{int \texorpdfstring{$\ast$}{*}}]{tlog }\end{DoxyParamCaption})}
+
+
+
+Gestion d\textquotesingle{}une commande. 
+
+Cette fonction permet de gérer une commande en demandant à l\textquotesingle{}utilisateur de saisir les références et les quantités de produit qu\textquotesingle{}il souhaite commander. Elle vérifie si ces quantités sont disponibles et si le seuil est suffisant. Résuit ensuite les quantités dans le tableau, en fonction des quantités du produit commandé.
+
+
+\begin{DoxyParams}{Paramètres}
+{\em tref} & Le tableau des références \\
+\hline
+{\em tqte} & Le tableau des quantités \\
+\hline
+{\em tlog} & nombre de produit dans le tableau (taille logique) \\
+\hline
+\end{DoxyParams}
+\Hypertarget{globale_8c_ab75f25ab4c80e23cd4464c711fe8e26e}\label{globale_8c_ab75f25ab4c80e23cd4464c711fe8e26e} 
+\index{globale.c@{globale.c}!globaleDevis@{globaleDevis}}
+\index{globaleDevis@{globaleDevis}!globale.c@{globale.c}}
+\doxysubsubsection{\texorpdfstring{globaleDevis()}{globaleDevis()}}
+{\footnotesize\ttfamily void globale\+Devis (\begin{DoxyParamCaption}\item[{int}]{tref\mbox{[}$\,$\mbox{]},  }\item[{int}]{tqte\mbox{[}$\,$\mbox{]},  }\item[{float}]{tprix\mbox{[}$\,$\mbox{]},  }\item[{int}]{tlog,  }\item[{int}]{tref\+Cmd\mbox{[}$\,$\mbox{]},  }\item[{int}]{tqte\+Cmd\mbox{[}$\,$\mbox{]},  }\item[{float}]{tprix\+Cmd\mbox{[}$\,$\mbox{]},  }\item[{int}]{tlog\+Cmd }\end{DoxyParamCaption})}
+
+
+
+Fonction de gestion d\textquotesingle{}un devis. 
+
+Cette fonction permet de gérer un devis en demandant à l\textquotesingle{}utilisateur de saisir les références et les quantités de produit qu\textquotesingle{}il souhaite commander. Elle vérifie si ces quantités sont disponibles et si le seuil est suffisant. Elle ajoute les éléments du devis dans des tableaux et calcule le montant total. Enfin, elle affiche le devis.
+
+
+\begin{DoxyParams}{Paramètres}
+{\em tref} & Le tableau des références \\
+\hline
+{\em tqte} & Le tableau des quantités \\
+\hline
+{\em tprix} & Le tableau des prix \\
+\hline
+{\em tlog} & nombre de produit dans le tableau (taille logique) \\
+\hline
+{\em tref\+Cmd} & Le tableau des références du devis \\
+\hline
+{\em tqte\+Cmd} & Le tableau des quantités du devis \\
+\hline
+{\em tprix\+Cmd} & Le tableau des montants du devis \\
+\hline
+{\em tlog\+Cmd} & La longueur logique du tableau du devis \\
+\hline
+\end{DoxyParams}
+\Hypertarget{globale_8c_a586da17cda1b8301314f73fa87aa954b}\label{globale_8c_a586da17cda1b8301314f73fa87aa954b} 
+\index{globale.c@{globale.c}!globaleModifPrix@{globaleModifPrix}}
+\index{globaleModifPrix@{globaleModifPrix}!globale.c@{globale.c}}
+\doxysubsubsection{\texorpdfstring{globaleModifPrix()}{globaleModifPrix()}}
+{\footnotesize\ttfamily void globale\+Modif\+Prix (\begin{DoxyParamCaption}\item[{int}]{tref\mbox{[}$\,$\mbox{]},  }\item[{float}]{tprix\mbox{[}$\,$\mbox{]},  }\item[{int}]{tlog }\end{DoxyParamCaption})}
+
+
+
+teste les valeurs et modifie le seuil d\textquotesingle{}un produit dans le tableau seuil 
+
+
+\begin{DoxyParams}{Paramètres}
+{\em tref} & le tableau des références \\
+\hline
+{\em tprix} & le tableau des prix \\
+\hline
+{\em tlog} & le nombre de produit dans le tableau (taille logique) \\
+\hline
+\end{DoxyParams}
+\Hypertarget{globale_8c_a545d280b7a06030cb92d1f090a84b091}\label{globale_8c_a545d280b7a06030cb92d1f090a84b091} 
+\index{globale.c@{globale.c}!globaleModifSeuil@{globaleModifSeuil}}
+\index{globaleModifSeuil@{globaleModifSeuil}!globale.c@{globale.c}}
+\doxysubsubsection{\texorpdfstring{globaleModifSeuil()}{globaleModifSeuil()}}
+{\footnotesize\ttfamily void globale\+Modif\+Seuil (\begin{DoxyParamCaption}\item[{int}]{tref\mbox{[}$\,$\mbox{]},  }\item[{int}]{tseuil\mbox{[}$\,$\mbox{]},  }\item[{int}]{tlog }\end{DoxyParamCaption})}
+
+
+
+teste les valeurs et modifie le seuil d\textquotesingle{}un produit dans le tableau seuil 
+
+
+\begin{DoxyParams}{Paramètres}
+{\em tref} & le tableau des références \\
+\hline
+{\em tseuil} & le tableau des seuils \\
+\hline
+{\em tlog} & le nombre de produit dans le tableau (taille logique) \\
+\hline
+\end{DoxyParams}
+\Hypertarget{globale_8c_a5a2594b8512b709216324f4791ee4c18}\label{globale_8c_a5a2594b8512b709216324f4791ee4c18} 
+\index{globale.c@{globale.c}!globaleSuppProduit@{globaleSuppProduit}}
+\index{globaleSuppProduit@{globaleSuppProduit}!globale.c@{globale.c}}
+\doxysubsubsection{\texorpdfstring{globaleSuppProduit()}{globaleSuppProduit()}}
+{\footnotesize\ttfamily void globale\+Supp\+Produit (\begin{DoxyParamCaption}\item[{int}]{tref\mbox{[}$\,$\mbox{]},  }\item[{int}]{tqte\mbox{[}$\,$\mbox{]},  }\item[{float}]{tprix\mbox{[}$\,$\mbox{]},  }\item[{int}]{tseuil\mbox{[}$\,$\mbox{]},  }\item[{int \texorpdfstring{$\ast$}{*}}]{tlog }\end{DoxyParamCaption})}
+
+
+
+teste les valeurs et supprime un produit des tableaux 
+
+
+\begin{DoxyParams}{Paramètres}
+{\em tref} & le tableau des références \\
+\hline
+{\em tqte} & le tableau des quantités \\
+\hline
+{\em tprix} & le tableau des prix \\
+\hline
+{\em tseuil} & le tableau des seuils \\
+\hline
+{\em tlog} & Le nombre de produit dans le tableau (taille logique) \\
+\hline
+\end{DoxyParams}

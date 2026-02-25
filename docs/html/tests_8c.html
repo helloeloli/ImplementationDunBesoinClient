@@ -1,0 +1,564 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>SAE 1.01 : Implémentation d&#39;un besoin client: Référence du fichier source/tests.c</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">SAE 1.01 : Implémentation d&#39;un besoin client
+   </div>
+   <div id="projectbrief">L&#39;objectif de cette SAÉ est de fournir une application qui permet de gérer le stock</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Recherche');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Chargement...</div>
+<div class="SRStatus" id="Searching">Recherche...</div>
+<div class="SRStatus" id="NoMatches">Aucune correspondance</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_b2f33c71d4aa5e7af42a1ca61ff5af1b.html">source</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#func-members">Fonctions</a>  </div>
+  <div class="headertitle"><div class="title">Référence du fichier tests.c</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><code>#include &lt;stdio.h&gt;</code><br />
+<code>#include &quot;<a class="el" href="fichier_8h_source.html">fichier.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="produit_8h_source.html">produit.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="affichage_8h_source.html">affichage.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="globale_8h_source.html">globale.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="tests_8h_source.html">tests.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Graphe des dépendances par inclusion de tests.c:</div>
+<div class="dyncontent">
+<div class="center"><img src="tests_8c__incl.png" border="0" usemap="#asource_2tests_8c" alt=""/></div>
+</div>
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Fonctions</h2></td></tr>
+<tr class="memitem:a24d49b869f1c960e850b432e3c652251" id="r_a24d49b869f1c960e850b432e3c652251"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="tests_8c.html#a24d49b869f1c960e850b432e3c652251">testChargement</a> (void)</td></tr>
+<tr class="memdesc:a24d49b869f1c960e850b432e3c652251"><td class="mdescLeft">&#160;</td><td class="mdescRight">test de la fonction chargementFichier  <br /></td></tr>
+<tr class="separator:a24d49b869f1c960e850b432e3c652251"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5f4991ef8367eefc178c32e0eb3219de" id="r_a5f4991ef8367eefc178c32e0eb3219de"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="tests_8c.html#a5f4991ef8367eefc178c32e0eb3219de">testSauvegarde</a> (void)</td></tr>
+<tr class="memdesc:a5f4991ef8367eefc178c32e0eb3219de"><td class="mdescLeft">&#160;</td><td class="mdescRight">test de la fonction sauvegardeFichier  <br /></td></tr>
+<tr class="separator:a5f4991ef8367eefc178c32e0eb3219de"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0175639ef4ea563f15ae93fffa740f99" id="r_a0175639ef4ea563f15ae93fffa740f99"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="tests_8c.html#a0175639ef4ea563f15ae93fffa740f99">testChoix</a> (void)</td></tr>
+<tr class="memdesc:a0175639ef4ea563f15ae93fffa740f99"><td class="mdescLeft">&#160;</td><td class="mdescRight">test de la fonction Choix et affiche le choix saisie par l'utilisateur  <br /></td></tr>
+<tr class="separator:a0175639ef4ea563f15ae93fffa740f99"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac78d29d79c5c7d527552b930b78ad0f9" id="r_ac78d29d79c5c7d527552b930b78ad0f9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="tests_8c.html#ac78d29d79c5c7d527552b930b78ad0f9">testAffichageP</a> (void)</td></tr>
+<tr class="memdesc:ac78d29d79c5c7d527552b930b78ad0f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">test de la fonction affichage  <br /></td></tr>
+<tr class="separator:ac78d29d79c5c7d527552b930b78ad0f9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaccf896ceff46039b08f8dffdc539353" id="r_aaccf896ceff46039b08f8dffdc539353"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="tests_8c.html#aaccf896ceff46039b08f8dffdc539353">testRisqueStock</a> (void)</td></tr>
+<tr class="memdesc:aaccf896ceff46039b08f8dffdc539353"><td class="mdescLeft">&#160;</td><td class="mdescRight">Test de la fonction RisqueStock.  <br /></td></tr>
+<tr class="separator:aaccf896ceff46039b08f8dffdc539353"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a851fca94be7cf2ba71d45ef29b63b19a" id="r_a851fca94be7cf2ba71d45ef29b63b19a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="tests_8c.html#a851fca94be7cf2ba71d45ef29b63b19a">testSup</a> (void)</td></tr>
+<tr class="memdesc:a851fca94be7cf2ba71d45ef29b63b19a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Test de la fonction Suppr.  <br /></td></tr>
+<tr class="separator:a851fca94be7cf2ba71d45ef29b63b19a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5705672fe911aa929a61afe1778048de" id="r_a5705672fe911aa929a61afe1778048de"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="tests_8c.html#a5705672fe911aa929a61afe1778048de">testCommande</a> (void)</td></tr>
+<tr class="memdesc:a5705672fe911aa929a61afe1778048de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Test de la fonction commande.  <br /></td></tr>
+<tr class="separator:a5705672fe911aa929a61afe1778048de"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8b7bc6873a02a87a29e35fb796c521b9" id="r_a8b7bc6873a02a87a29e35fb796c521b9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="tests_8c.html#a8b7bc6873a02a87a29e35fb796c521b9">testAjoutProduit</a> (void)</td></tr>
+<tr class="memdesc:a8b7bc6873a02a87a29e35fb796c521b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">test de la fonction ajoutProduit  <br /></td></tr>
+<tr class="separator:a8b7bc6873a02a87a29e35fb796c521b9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a02e2ec06b4fef38f4fffa9191f7a7e00" id="r_a02e2ec06b4fef38f4fffa9191f7a7e00"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="tests_8c.html#a02e2ec06b4fef38f4fffa9191f7a7e00">testModifPrix</a> (void)</td></tr>
+<tr class="memdesc:a02e2ec06b4fef38f4fffa9191f7a7e00"><td class="mdescLeft">&#160;</td><td class="mdescRight">Test de la fonction modifPrix.  <br /></td></tr>
+<tr class="separator:a02e2ec06b4fef38f4fffa9191f7a7e00"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae7a9234ed3e21e668db217ae93a45e5e" id="r_ae7a9234ed3e21e668db217ae93a45e5e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="tests_8c.html#ae7a9234ed3e21e668db217ae93a45e5e">testModifSeuil</a> (void)</td></tr>
+<tr class="memdesc:ae7a9234ed3e21e668db217ae93a45e5e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Test de la fonction ModifSeuil.  <br /></td></tr>
+<tr class="separator:ae7a9234ed3e21e668db217ae93a45e5e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6cdd71e5cae61655e6b8b2192aa87c70" id="r_a6cdd71e5cae61655e6b8b2192aa87c70"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="tests_8c.html#a6cdd71e5cae61655e6b8b2192aa87c70">testRechTab</a> (void)</td></tr>
+<tr class="memdesc:a6cdd71e5cae61655e6b8b2192aa87c70"><td class="mdescLeft">&#160;</td><td class="mdescRight">Test de la fonction RechTab.  <br /></td></tr>
+<tr class="separator:a6cdd71e5cae61655e6b8b2192aa87c70"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a53ee443dfdfec05ae917e26dd3aeb35c" id="r_a53ee443dfdfec05ae917e26dd3aeb35c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="tests_8c.html#a53ee443dfdfec05ae917e26dd3aeb35c">testDevis</a> (void)</td></tr>
+<tr class="memdesc:a53ee443dfdfec05ae917e26dd3aeb35c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Test de la fonction devis.  <br /></td></tr>
+<tr class="separator:a53ee443dfdfec05ae917e26dd3aeb35c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a99c30facfb0da9f3d859aee668532e5b" id="r_a99c30facfb0da9f3d859aee668532e5b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="tests_8c.html#a99c30facfb0da9f3d859aee668532e5b">testglobaleAjoutProduit</a> (void)</td></tr>
+<tr class="memdesc:a99c30facfb0da9f3d859aee668532e5b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Test de la fonction global ajoutProduit.  <br /></td></tr>
+<tr class="separator:a99c30facfb0da9f3d859aee668532e5b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a40986e699431b2bfa98eaaf4c0f2e229" id="r_a40986e699431b2bfa98eaaf4c0f2e229"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="tests_8c.html#a40986e699431b2bfa98eaaf4c0f2e229">testglobaleSuppProduit</a> (void)</td></tr>
+<tr class="memdesc:a40986e699431b2bfa98eaaf4c0f2e229"><td class="mdescLeft">&#160;</td><td class="mdescRight">Test de la fonction globaleSuppProduit.  <br /></td></tr>
+<tr class="separator:a40986e699431b2bfa98eaaf4c0f2e229"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac276e9cd9b584d11efa08d641491797b" id="r_ac276e9cd9b584d11efa08d641491797b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="tests_8c.html#ac276e9cd9b584d11efa08d641491797b">testglobaleModifPrix</a> (void)</td></tr>
+<tr class="memdesc:ac276e9cd9b584d11efa08d641491797b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Test de la fonction globaleModifPrix.  <br /></td></tr>
+<tr class="separator:ac276e9cd9b584d11efa08d641491797b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7f4d738d3c25d2f40bb041d8d8ed6345" id="r_a7f4d738d3c25d2f40bb041d8d8ed6345"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="tests_8c.html#a7f4d738d3c25d2f40bb041d8d8ed6345">testglobaleModifSeuil</a> (void)</td></tr>
+<tr class="memdesc:a7f4d738d3c25d2f40bb041d8d8ed6345"><td class="mdescLeft">&#160;</td><td class="mdescRight">Test de la fonction globaleModifSeuil.  <br /></td></tr>
+<tr class="separator:a7f4d738d3c25d2f40bb041d8d8ed6345"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3a83310bac4e8b6aa1ad224ea4c67c5d" id="r_a3a83310bac4e8b6aa1ad224ea4c67c5d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="tests_8c.html#a3a83310bac4e8b6aa1ad224ea4c67c5d">testglobaleCommande</a> (void)</td></tr>
+<tr class="memdesc:a3a83310bac4e8b6aa1ad224ea4c67c5d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Test de la fonction globaleCommande.  <br /></td></tr>
+<tr class="separator:a3a83310bac4e8b6aa1ad224ea4c67c5d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a51e5ae26a5806c90c6faff6be71b0b8f" id="r_a51e5ae26a5806c90c6faff6be71b0b8f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="tests_8c.html#a51e5ae26a5806c90c6faff6be71b0b8f">testglobaleAff1Produit</a> (void)</td></tr>
+<tr class="memdesc:a51e5ae26a5806c90c6faff6be71b0b8f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Test de la fonction globaleAff1Produit.  <br /></td></tr>
+<tr class="separator:a51e5ae26a5806c90c6faff6be71b0b8f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a828aed38130d3faf201a3b7863207d83" id="r_a828aed38130d3faf201a3b7863207d83"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="tests_8c.html#a828aed38130d3faf201a3b7863207d83">testglobaleDevis</a> (void)</td></tr>
+<tr class="memdesc:a828aed38130d3faf201a3b7863207d83"><td class="mdescLeft">&#160;</td><td class="mdescRight">Test de la fonction globaleDevis.  <br /></td></tr>
+<tr class="separator:a828aed38130d3faf201a3b7863207d83"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a696d83f9abfb028dcf19e4a21e644e69" id="r_a696d83f9abfb028dcf19e4a21e644e69"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="tests_8c.html#a696d83f9abfb028dcf19e4a21e644e69">testglobale</a> (void)</td></tr>
+<tr class="memdesc:a696d83f9abfb028dcf19e4a21e644e69"><td class="mdescLeft">&#160;</td><td class="mdescRight">Test de la fonction globale.  <br /></td></tr>
+<tr class="separator:a696d83f9abfb028dcf19e4a21e644e69"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<h2 class="groupheader">Documentation des fonctions</h2>
+<a id="ac78d29d79c5c7d527552b930b78ad0f9" name="ac78d29d79c5c7d527552b930b78ad0f9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac78d29d79c5c7d527552b930b78ad0f9">&#9670;&#160;</a></span>testAffichageP()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void testAffichageP </td>
+          <td>(</td>
+          <td class="paramtype">void&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>test de la fonction affichage </p>
+
+</div>
+</div>
+<a id="a8b7bc6873a02a87a29e35fb796c521b9" name="a8b7bc6873a02a87a29e35fb796c521b9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b7bc6873a02a87a29e35fb796c521b9">&#9670;&#160;</a></span>testAjoutProduit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void testAjoutProduit </td>
+          <td>(</td>
+          <td class="paramtype">void&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>test de la fonction ajoutProduit </p>
+
+</div>
+</div>
+<a id="a24d49b869f1c960e850b432e3c652251" name="a24d49b869f1c960e850b432e3c652251"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a24d49b869f1c960e850b432e3c652251">&#9670;&#160;</a></span>testChargement()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void testChargement </td>
+          <td>(</td>
+          <td class="paramtype">void&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>test de la fonction chargementFichier </p>
+
+</div>
+</div>
+<a id="a0175639ef4ea563f15ae93fffa740f99" name="a0175639ef4ea563f15ae93fffa740f99"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0175639ef4ea563f15ae93fffa740f99">&#9670;&#160;</a></span>testChoix()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void testChoix </td>
+          <td>(</td>
+          <td class="paramtype">void&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>test de la fonction Choix et affiche le choix saisie par l'utilisateur </p>
+
+</div>
+</div>
+<a id="a5705672fe911aa929a61afe1778048de" name="a5705672fe911aa929a61afe1778048de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5705672fe911aa929a61afe1778048de">&#9670;&#160;</a></span>testCommande()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void testCommande </td>
+          <td>(</td>
+          <td class="paramtype">void&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Test de la fonction commande. </p>
+
+</div>
+</div>
+<a id="a53ee443dfdfec05ae917e26dd3aeb35c" name="a53ee443dfdfec05ae917e26dd3aeb35c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a53ee443dfdfec05ae917e26dd3aeb35c">&#9670;&#160;</a></span>testDevis()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void testDevis </td>
+          <td>(</td>
+          <td class="paramtype">void&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Test de la fonction devis. </p>
+
+</div>
+</div>
+<a id="a696d83f9abfb028dcf19e4a21e644e69" name="a696d83f9abfb028dcf19e4a21e644e69"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a696d83f9abfb028dcf19e4a21e644e69">&#9670;&#160;</a></span>testglobale()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void testglobale </td>
+          <td>(</td>
+          <td class="paramtype">void&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Test de la fonction globale. </p>
+
+</div>
+</div>
+<a id="a51e5ae26a5806c90c6faff6be71b0b8f" name="a51e5ae26a5806c90c6faff6be71b0b8f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a51e5ae26a5806c90c6faff6be71b0b8f">&#9670;&#160;</a></span>testglobaleAff1Produit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void testglobaleAff1Produit </td>
+          <td>(</td>
+          <td class="paramtype">void&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Test de la fonction globaleAff1Produit. </p>
+
+</div>
+</div>
+<a id="a99c30facfb0da9f3d859aee668532e5b" name="a99c30facfb0da9f3d859aee668532e5b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a99c30facfb0da9f3d859aee668532e5b">&#9670;&#160;</a></span>testglobaleAjoutProduit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void testglobaleAjoutProduit </td>
+          <td>(</td>
+          <td class="paramtype">void&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Test de la fonction global ajoutProduit. </p>
+
+</div>
+</div>
+<a id="a3a83310bac4e8b6aa1ad224ea4c67c5d" name="a3a83310bac4e8b6aa1ad224ea4c67c5d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3a83310bac4e8b6aa1ad224ea4c67c5d">&#9670;&#160;</a></span>testglobaleCommande()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void testglobaleCommande </td>
+          <td>(</td>
+          <td class="paramtype">void&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Test de la fonction globaleCommande. </p>
+
+</div>
+</div>
+<a id="a828aed38130d3faf201a3b7863207d83" name="a828aed38130d3faf201a3b7863207d83"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a828aed38130d3faf201a3b7863207d83">&#9670;&#160;</a></span>testglobaleDevis()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void testglobaleDevis </td>
+          <td>(</td>
+          <td class="paramtype">void&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Test de la fonction globaleDevis. </p>
+
+</div>
+</div>
+<a id="ac276e9cd9b584d11efa08d641491797b" name="ac276e9cd9b584d11efa08d641491797b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac276e9cd9b584d11efa08d641491797b">&#9670;&#160;</a></span>testglobaleModifPrix()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void testglobaleModifPrix </td>
+          <td>(</td>
+          <td class="paramtype">void&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Test de la fonction globaleModifPrix. </p>
+
+</div>
+</div>
+<a id="a7f4d738d3c25d2f40bb041d8d8ed6345" name="a7f4d738d3c25d2f40bb041d8d8ed6345"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7f4d738d3c25d2f40bb041d8d8ed6345">&#9670;&#160;</a></span>testglobaleModifSeuil()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void testglobaleModifSeuil </td>
+          <td>(</td>
+          <td class="paramtype">void&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Test de la fonction globaleModifSeuil. </p>
+
+</div>
+</div>
+<a id="a40986e699431b2bfa98eaaf4c0f2e229" name="a40986e699431b2bfa98eaaf4c0f2e229"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a40986e699431b2bfa98eaaf4c0f2e229">&#9670;&#160;</a></span>testglobaleSuppProduit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void testglobaleSuppProduit </td>
+          <td>(</td>
+          <td class="paramtype">void&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Test de la fonction globaleSuppProduit. </p>
+
+</div>
+</div>
+<a id="a02e2ec06b4fef38f4fffa9191f7a7e00" name="a02e2ec06b4fef38f4fffa9191f7a7e00"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a02e2ec06b4fef38f4fffa9191f7a7e00">&#9670;&#160;</a></span>testModifPrix()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void testModifPrix </td>
+          <td>(</td>
+          <td class="paramtype">void&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Test de la fonction modifPrix. </p>
+
+</div>
+</div>
+<a id="ae7a9234ed3e21e668db217ae93a45e5e" name="ae7a9234ed3e21e668db217ae93a45e5e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae7a9234ed3e21e668db217ae93a45e5e">&#9670;&#160;</a></span>testModifSeuil()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void testModifSeuil </td>
+          <td>(</td>
+          <td class="paramtype">void&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Test de la fonction ModifSeuil. </p>
+
+</div>
+</div>
+<a id="a6cdd71e5cae61655e6b8b2192aa87c70" name="a6cdd71e5cae61655e6b8b2192aa87c70"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6cdd71e5cae61655e6b8b2192aa87c70">&#9670;&#160;</a></span>testRechTab()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void testRechTab </td>
+          <td>(</td>
+          <td class="paramtype">void&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Test de la fonction RechTab. </p>
+
+</div>
+</div>
+<a id="aaccf896ceff46039b08f8dffdc539353" name="aaccf896ceff46039b08f8dffdc539353"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaccf896ceff46039b08f8dffdc539353">&#9670;&#160;</a></span>testRisqueStock()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void testRisqueStock </td>
+          <td>(</td>
+          <td class="paramtype">void&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Test de la fonction RisqueStock. </p>
+
+</div>
+</div>
+<a id="a5f4991ef8367eefc178c32e0eb3219de" name="a5f4991ef8367eefc178c32e0eb3219de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f4991ef8367eefc178c32e0eb3219de">&#9670;&#160;</a></span>testSauvegarde()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void testSauvegarde </td>
+          <td>(</td>
+          <td class="paramtype">void&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>test de la fonction sauvegardeFichier </p>
+
+</div>
+</div>
+<a id="a851fca94be7cf2ba71d45ef29b63b19a" name="a851fca94be7cf2ba71d45ef29b63b19a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a851fca94be7cf2ba71d45ef29b63b19a">&#9670;&#160;</a></span>testSup()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void testSup </td>
+          <td>(</td>
+          <td class="paramtype">void&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Test de la fonction Suppr. </p>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Généré par&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

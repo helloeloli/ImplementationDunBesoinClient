@@ -1,0 +1,131 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>SAE 1.01 : Implémentation d&#39;un besoin client:  Fichier source de source/produit.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">SAE 1.01 : Implémentation d&#39;un besoin client
+   </div>
+   <div id="projectbrief">L&#39;objectif de cette SAÉ est de fournir une application qui permet de gérer le stock</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Recherche');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Chargement...</div>
+<div class="SRStatus" id="Searching">Recherche...</div>
+<div class="SRStatus" id="NoMatches">Aucune correspondance</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_b2f33c71d4aa5e7af42a1ca61ff5af1b.html">source</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="headertitle"><div class="title">produit.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="produit_8h.html">Aller à la documentation de ce fichier.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="keywordtype">void</span> <a class="code hl_function" href="produit_8h.html#a273495eaefc4ac9def21cc5dc4105af1">ajoutProduit</a>(<span class="keywordtype">int</span> tref[], <span class="keywordtype">int</span> tqte[], <span class="keywordtype">float</span> tprix[], <span class="keywordtype">int</span> tseuil[], <span class="keywordtype">int</span> *tlog, <span class="keywordtype">int</span> tmax, <span class="keywordtype">int</span> ref, <span class="keywordtype">int</span> qte, <span class="keywordtype">float</span> prix,<span class="keywordtype">int</span> seuil );</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span> </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="keywordtype">void</span> <a class="code hl_function" href="produit_8h.html#a632d808108a9aac43cb8ec5fd1255b7b">modifPrix</a>(<span class="keywordtype">int</span> tref[], <span class="keywordtype">int</span> ref, <span class="keywordtype">float</span> tprix[], <span class="keywordtype">float</span> nvPrix, <span class="keywordtype">int</span> *tlog);   </div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="keywordtype">void</span> <a class="code hl_function" href="produit_8h.html#a4b1dd9a11f6b9dac96af1fa675d59dc8">Suppr</a>(<span class="keywordtype">int</span> tref[], <span class="keywordtype">int</span> tqte[], <span class="keywordtype">float</span> tprix[], <span class="keywordtype">int</span> tseuil[],<span class="keywordtype">int</span> *tlog, <span class="keywordtype">int</span> rProd);</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span> </div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span><span class="keywordtype">int</span> <a class="code hl_function" href="produit_8h.html#a53f26fbf53de8dffb5e5bc22ea05338b">RechTab</a>(<span class="keywordtype">int</span> tab[], <span class="keywordtype">int</span> tlog, <span class="keywordtype">int</span> val);</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span> </div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span> </div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span><span class="keywordtype">void</span> <a class="code hl_function" href="produit_8h.html#af180ba8d3aacf1a47c1c2fbed0cb22b5">ModifSeuil</a>(<span class="keywordtype">int</span> tref[],<span class="keywordtype">int</span> tseuil[],<span class="keywordtype">int</span> nvSeuil,<span class="keywordtype">int</span> rProd,<span class="keywordtype">int</span> tlog);</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span> </div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span> </div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span><span class="keywordtype">void</span> <a class="code hl_function" href="produit_8h.html#ab61c1beb90d98b1337f77af0e1520690">commande</a>(<span class="keywordtype">int</span> tref[], <span class="keywordtype">int</span> tqte[], <span class="keywordtype">int</span> tlog, <span class="keywordtype">int</span> ref, <span class="keywordtype">int</span> qteCmd, <span class="keywordtype">int</span> *valide);</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span> </div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span> </div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span><span class="keywordtype">int</span> <a class="code hl_function" href="produit_8h.html#a991139d66c70424db985b6ac8382bf16">verifQte</a>(<span class="keywordtype">int</span> tqte[], <span class="keywordtype">int</span> qteCmd, <span class="keywordtype">int</span> i);</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span> </div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span> </div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span><span class="keywordtype">void</span> <a class="code hl_function" href="produit_8h.html#ad646f227bea27351549a7658a0354e72">metAJourQte</a>(<span class="keywordtype">int</span> tqte[], <span class="keywordtype">int</span> qteCmd, <span class="keywordtype">int</span> i); </div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span> </div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span> </div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span><span class="keywordtype">int</span> <a class="code hl_function" href="produit_8h.html#acce5cbde735e8cd5d8b52ba2b335ca99">verifSeuil</a>(<span class="keywordtype">int</span> tqte[] ,<span class="keywordtype">int</span> tseuil[], <span class="keywordtype">int</span> i);</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span> </div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span> </div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span><span class="keywordtype">void</span> <a class="code hl_function" href="produit_8h.html#ab2533ac26c19346a141a30770fbb100e">devis</a>(<span class="keywordtype">int</span> trefCmd[],<span class="keywordtype">int</span> tqteCmd[], <span class="keywordtype">float</span> tprixCmd[], <span class="keywordtype">float</span> tprix[], <span class="keywordtype">int</span> *tlogCmd, <span class="keywordtype">int</span> ref, <span class="keywordtype">int</span> qteCmd, <span class="keywordtype">int</span> i, <span class="keywordtype">int</span> tmax);</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span> </div>
+<div class="ttc" id="aproduit_8h_html_a273495eaefc4ac9def21cc5dc4105af1"><div class="ttname"><a href="produit_8h.html#a273495eaefc4ac9def21cc5dc4105af1">ajoutProduit</a></div><div class="ttdeci">void ajoutProduit(int tref[], int tqte[], float tprix[], int tseuil[], int *tlog, int tmax, int ref, int qte, float prix, int seuil)</div><div class="ttdoc">Ajoute un produit dans le tableau.</div><div class="ttdef"><b>Definition</b> produit.c:4</div></div>
+<div class="ttc" id="aproduit_8h_html_a4b1dd9a11f6b9dac96af1fa675d59dc8"><div class="ttname"><a href="produit_8h.html#a4b1dd9a11f6b9dac96af1fa675d59dc8">Suppr</a></div><div class="ttdeci">void Suppr(int tref[], int tqte[], float tprix[], int tseuil[], int *tlog, int rProd)</div><div class="ttdoc">Supprime un produit du tableau.</div><div class="ttdef"><b>Definition</b> produit.c:52</div></div>
+<div class="ttc" id="aproduit_8h_html_a53f26fbf53de8dffb5e5bc22ea05338b"><div class="ttname"><a href="produit_8h.html#a53f26fbf53de8dffb5e5bc22ea05338b">RechTab</a></div><div class="ttdeci">int RechTab(int tab[], int tlog, int val)</div><div class="ttdoc">Recherche un élément dans un tableau.</div><div class="ttdef"><b>Definition</b> produit.c:42</div></div>
+<div class="ttc" id="aproduit_8h_html_a632d808108a9aac43cb8ec5fd1255b7b"><div class="ttname"><a href="produit_8h.html#a632d808108a9aac43cb8ec5fd1255b7b">modifPrix</a></div><div class="ttdeci">void modifPrix(int tref[], int ref, float tprix[], float nvPrix, int *tlog)</div><div class="ttdoc">Modifie le prix d'un produit.</div><div class="ttdef"><b>Definition</b> produit.c:26</div></div>
+<div class="ttc" id="aproduit_8h_html_a991139d66c70424db985b6ac8382bf16"><div class="ttname"><a href="produit_8h.html#a991139d66c70424db985b6ac8382bf16">verifQte</a></div><div class="ttdeci">int verifQte(int tqte[], int qteCmd, int i)</div><div class="ttdoc">Vérifie si la quantité demandée est disponible.</div><div class="ttdef"><b>Definition</b> produit.c:124</div></div>
+<div class="ttc" id="aproduit_8h_html_ab2533ac26c19346a141a30770fbb100e"><div class="ttname"><a href="produit_8h.html#ab2533ac26c19346a141a30770fbb100e">devis</a></div><div class="ttdeci">void devis(int trefCmd[], int tqteCmd[], float tprixCmd[], float tprix[], int *tlogCmd, int ref, int qteCmd, int i, int tmax)</div><div class="ttdoc">Gestion d'un devis.</div><div class="ttdef"><b>Definition</b> produit.c:136</div></div>
+<div class="ttc" id="aproduit_8h_html_ab61c1beb90d98b1337f77af0e1520690"><div class="ttname"><a href="produit_8h.html#ab61c1beb90d98b1337f77af0e1520690">commande</a></div><div class="ttdeci">void commande(int tref[], int tqte[], int tlog, int ref, int qteCmd, int *valide)</div><div class="ttdoc">Traite une commande.</div><div class="ttdef"><b>Definition</b> produit.c:101</div></div>
+<div class="ttc" id="aproduit_8h_html_acce5cbde735e8cd5d8b52ba2b335ca99"><div class="ttname"><a href="produit_8h.html#acce5cbde735e8cd5d8b52ba2b335ca99">verifSeuil</a></div><div class="ttdeci">int verifSeuil(int tqte[], int tseuil[], int i)</div><div class="ttdoc">Vérifie si une commande peut être honorée en fonction du seuil.</div><div class="ttdef"><b>Definition</b> produit.c:94</div></div>
+<div class="ttc" id="aproduit_8h_html_ad646f227bea27351549a7658a0354e72"><div class="ttname"><a href="produit_8h.html#ad646f227bea27351549a7658a0354e72">metAJourQte</a></div><div class="ttdeci">void metAJourQte(int tqte[], int qteCmd, int i)</div><div class="ttdoc">Met à jour la quantité d'un produit.</div><div class="ttdef"><b>Definition</b> produit.c:131</div></div>
+<div class="ttc" id="aproduit_8h_html_af180ba8d3aacf1a47c1c2fbed0cb22b5"><div class="ttname"><a href="produit_8h.html#af180ba8d3aacf1a47c1c2fbed0cb22b5">ModifSeuil</a></div><div class="ttdeci">void ModifSeuil(int tref[], int tseuil[], int nvSeuil, int rProd, int tlog)</div><div class="ttdoc">Modifie le seuil d'un produit.</div><div class="ttdef"><b>Definition</b> produit.c:79</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Généré par&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

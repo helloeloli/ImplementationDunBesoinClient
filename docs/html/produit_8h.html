@@ -1,0 +1,743 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>SAE 1.01 : Implémentation d&#39;un besoin client: Référence du fichier source/produit.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">SAE 1.01 : Implémentation d&#39;un besoin client
+   </div>
+   <div id="projectbrief">L&#39;objectif de cette SAÉ est de fournir une application qui permet de gérer le stock</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Recherche');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Chargement...</div>
+<div class="SRStatus" id="Searching">Recherche...</div>
+<div class="SRStatus" id="NoMatches">Aucune correspondance</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_b2f33c71d4aa5e7af42a1ca61ff5af1b.html">source</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#func-members">Fonctions</a>  </div>
+  <div class="headertitle"><div class="title">Référence du fichier produit.h</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Fonctions de gestion des produits dans un inventaire.  
+<a href="#details">Plus de détails...</a></p>
+<div class="textblock"><div class="dynheader">
+Ce graphe montre quels fichiers incluent directement ou indirectement ce fichier :</div>
+<div class="dyncontent">
+<div class="center"><img src="produit_8h__dep__incl.png" border="0" usemap="#asource_2produit_8hdep" alt=""/></div>
+</div>
+</div>
+<p><a href="produit_8h_source.html">Aller au code source de ce fichier.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Fonctions</h2></td></tr>
+<tr class="memitem:a273495eaefc4ac9def21cc5dc4105af1" id="r_a273495eaefc4ac9def21cc5dc4105af1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="produit_8h.html#a273495eaefc4ac9def21cc5dc4105af1">ajoutProduit</a> (int tref[], int tqte[], float tprix[], int tseuil[], int *tlog, int tmax, int ref, int qte, float prix, int seuil)</td></tr>
+<tr class="memdesc:a273495eaefc4ac9def21cc5dc4105af1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ajoute un produit dans le tableau.  <br /></td></tr>
+<tr class="separator:a273495eaefc4ac9def21cc5dc4105af1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a632d808108a9aac43cb8ec5fd1255b7b" id="r_a632d808108a9aac43cb8ec5fd1255b7b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="produit_8h.html#a632d808108a9aac43cb8ec5fd1255b7b">modifPrix</a> (int tref[], int ref, float tprix[], float nvPrix, int *tlog)</td></tr>
+<tr class="memdesc:a632d808108a9aac43cb8ec5fd1255b7b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Modifie le prix d'un produit.  <br /></td></tr>
+<tr class="separator:a632d808108a9aac43cb8ec5fd1255b7b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4b1dd9a11f6b9dac96af1fa675d59dc8" id="r_a4b1dd9a11f6b9dac96af1fa675d59dc8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="produit_8h.html#a4b1dd9a11f6b9dac96af1fa675d59dc8">Suppr</a> (int tref[], int tqte[], float tprix[], int tseuil[], int *tlog, int rProd)</td></tr>
+<tr class="memdesc:a4b1dd9a11f6b9dac96af1fa675d59dc8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Supprime un produit du tableau.  <br /></td></tr>
+<tr class="separator:a4b1dd9a11f6b9dac96af1fa675d59dc8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a53f26fbf53de8dffb5e5bc22ea05338b" id="r_a53f26fbf53de8dffb5e5bc22ea05338b"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="produit_8h.html#a53f26fbf53de8dffb5e5bc22ea05338b">RechTab</a> (int tab[], int tlog, int val)</td></tr>
+<tr class="memdesc:a53f26fbf53de8dffb5e5bc22ea05338b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Recherche un élément dans un tableau.  <br /></td></tr>
+<tr class="separator:a53f26fbf53de8dffb5e5bc22ea05338b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af180ba8d3aacf1a47c1c2fbed0cb22b5" id="r_af180ba8d3aacf1a47c1c2fbed0cb22b5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="produit_8h.html#af180ba8d3aacf1a47c1c2fbed0cb22b5">ModifSeuil</a> (int tref[], int tseuil[], int nvSeuil, int rProd, int tlog)</td></tr>
+<tr class="memdesc:af180ba8d3aacf1a47c1c2fbed0cb22b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Modifie le seuil d'un produit.  <br /></td></tr>
+<tr class="separator:af180ba8d3aacf1a47c1c2fbed0cb22b5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab61c1beb90d98b1337f77af0e1520690" id="r_ab61c1beb90d98b1337f77af0e1520690"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="produit_8h.html#ab61c1beb90d98b1337f77af0e1520690">commande</a> (int tref[], int tqte[], int tlog, int ref, int qteCmd, int *valide)</td></tr>
+<tr class="memdesc:ab61c1beb90d98b1337f77af0e1520690"><td class="mdescLeft">&#160;</td><td class="mdescRight">Traite une commande.  <br /></td></tr>
+<tr class="separator:ab61c1beb90d98b1337f77af0e1520690"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a991139d66c70424db985b6ac8382bf16" id="r_a991139d66c70424db985b6ac8382bf16"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="produit_8h.html#a991139d66c70424db985b6ac8382bf16">verifQte</a> (int tqte[], int qteCmd, int i)</td></tr>
+<tr class="memdesc:a991139d66c70424db985b6ac8382bf16"><td class="mdescLeft">&#160;</td><td class="mdescRight">Vérifie si la quantité demandée est disponible.  <br /></td></tr>
+<tr class="separator:a991139d66c70424db985b6ac8382bf16"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad646f227bea27351549a7658a0354e72" id="r_ad646f227bea27351549a7658a0354e72"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="produit_8h.html#ad646f227bea27351549a7658a0354e72">metAJourQte</a> (int tqte[], int qteCmd, int i)</td></tr>
+<tr class="memdesc:ad646f227bea27351549a7658a0354e72"><td class="mdescLeft">&#160;</td><td class="mdescRight">Met à jour la quantité d'un produit.  <br /></td></tr>
+<tr class="separator:ad646f227bea27351549a7658a0354e72"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acce5cbde735e8cd5d8b52ba2b335ca99" id="r_acce5cbde735e8cd5d8b52ba2b335ca99"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="produit_8h.html#acce5cbde735e8cd5d8b52ba2b335ca99">verifSeuil</a> (int tqte[], int tseuil[], int i)</td></tr>
+<tr class="memdesc:acce5cbde735e8cd5d8b52ba2b335ca99"><td class="mdescLeft">&#160;</td><td class="mdescRight">Vérifie si une commande peut être honorée en fonction du seuil.  <br /></td></tr>
+<tr class="separator:acce5cbde735e8cd5d8b52ba2b335ca99"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab2533ac26c19346a141a30770fbb100e" id="r_ab2533ac26c19346a141a30770fbb100e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="produit_8h.html#ab2533ac26c19346a141a30770fbb100e">devis</a> (int trefCmd[], int tqteCmd[], float tprixCmd[], float tprix[], int *tlogCmd, int ref, int qteCmd, int i, int tmax)</td></tr>
+<tr class="memdesc:ab2533ac26c19346a141a30770fbb100e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gestion d'un devis.  <br /></td></tr>
+<tr class="separator:ab2533ac26c19346a141a30770fbb100e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Description détaillée</h2>
+<div class="textblock"><p>Fonctions de gestion des produits dans un inventaire. </p>
+<p>Ce fichier contient les fonctions permettant d'ajouter, supprimer, modifier ou rechercher les produits dans un tableau représentant un inventaire.</p>
+<dl class="section author"><dt>Auteur</dt><dd>Elora LIAGRE &amp; Shreya ANGIA </dd></dl>
+<dl class="section date"><dt>Date</dt><dd>Octobre 2025 </dd></dl>
+</div><h2 class="groupheader">Documentation des fonctions</h2>
+<a id="a273495eaefc4ac9def21cc5dc4105af1" name="a273495eaefc4ac9def21cc5dc4105af1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a273495eaefc4ac9def21cc5dc4105af1">&#9670;&#160;</a></span>ajoutProduit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ajoutProduit </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>tref</em>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>tqte</em>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>tprix</em>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>tseuil</em>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int *&#160;</td>
+          <td class="paramname"><em>tlog</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>tmax</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>ref</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>qte</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>prix</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>seuil</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Ajoute un produit dans le tableau. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">tref</td><td>Le tableau des références </td></tr>
+    <tr><td class="paramname">tqte</td><td>Le tableau des quantités </td></tr>
+    <tr><td class="paramname">tprix</td><td>Le tableau des prix </td></tr>
+    <tr><td class="paramname">tseuil</td><td>Le tableau des seuils </td></tr>
+    <tr><td class="paramname">tlog</td><td>Le nombre de produit dans le tableau (taille logique) </td></tr>
+    <tr><td class="paramname">tmax</td><td>Le nombre maximum de produit dans le tableau (taille physique) </td></tr>
+    <tr><td class="paramname">ref</td><td>La référence du produit à ajouter </td></tr>
+    <tr><td class="paramname">qte</td><td>La quantité du produit à ajouter </td></tr>
+    <tr><td class="paramname">prix</td><td>Le prix du produit à ajouter </td></tr>
+    <tr><td class="paramname">seuil</td><td>Le seuil du produit à ajouter </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ab61c1beb90d98b1337f77af0e1520690" name="ab61c1beb90d98b1337f77af0e1520690"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab61c1beb90d98b1337f77af0e1520690">&#9670;&#160;</a></span>commande()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void commande </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>tref</em>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>tqte</em>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>tlog</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>ref</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>qteCmd</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int *&#160;</td>
+          <td class="paramname"><em>valide</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Traite une commande. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">tref</td><td>Le tableau des références </td></tr>
+    <tr><td class="paramname">tqte</td><td>Le tableau des quantités </td></tr>
+    <tr><td class="paramname">tlog</td><td>La taille logique du tableau </td></tr>
+    <tr><td class="paramname">ref</td><td>La référence du produit commandé </td></tr>
+    <tr><td class="paramname">qteCmd</td><td>La quantité commandée </td></tr>
+    <tr><td class="paramname">valide</td><td>Le résultat de la commande (-1 si la référence n'existe pas, -2 si la quantité est insuffisante, 0 sinon) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ab2533ac26c19346a141a30770fbb100e" name="ab2533ac26c19346a141a30770fbb100e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2533ac26c19346a141a30770fbb100e">&#9670;&#160;</a></span>devis()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void devis </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>trefCmd</em>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>tqteCmd</em>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>tprixCmd</em>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>tprix</em>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int *&#160;</td>
+          <td class="paramname"><em>tlogCmd</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>ref</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>qteCmd</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>i</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>tmax</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Gestion d'un devis. </p>
+<p>Cette fonction permet d'ajouter un élément au devis. Elle vérifie si la référence existe, si la quantité est valide, si le tableau de commande est plein et si le seuil est suffisant. Elle calcule le montant et ajoute les éléments au tableau de commande.</p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">trefCmd</td><td>Le tableau des références des produits commandés </td></tr>
+    <tr><td class="paramname">tqteCmd</td><td>Le tableau des quantités des produits commandés </td></tr>
+    <tr><td class="paramname">tprixCmd</td><td>Le tableau des montants des produits commandés </td></tr>
+    <tr><td class="paramname">tprix</td><td>Le tableau des prix des produits </td></tr>
+    <tr><td class="paramname">tlogCmd</td><td>nombre d'éléments dans le tableau de commande (taille logique) </td></tr>
+    <tr><td class="paramname">ref</td><td>La référence du produit à commander </td></tr>
+    <tr><td class="paramname">qteCmd</td><td>La quantité du produit à commander </td></tr>
+    <tr><td class="paramname">i</td><td>L'indice du produit à commander </td></tr>
+    <tr><td class="paramname">tmax</td><td>La taille maximale du tableau de commande </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ad646f227bea27351549a7658a0354e72" name="ad646f227bea27351549a7658a0354e72"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad646f227bea27351549a7658a0354e72">&#9670;&#160;</a></span>metAJourQte()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void metAJourQte </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>tqte</em>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>qteCmd</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>i</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Met à jour la quantité d'un produit. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">tqte</td><td>Le tableau des quantités </td></tr>
+    <tr><td class="paramname">qteCmd</td><td>La quantité commandée </td></tr>
+    <tr><td class="paramname">i</td><td>L'indice du produit à mettre à jour </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a632d808108a9aac43cb8ec5fd1255b7b" name="a632d808108a9aac43cb8ec5fd1255b7b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a632d808108a9aac43cb8ec5fd1255b7b">&#9670;&#160;</a></span>modifPrix()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void modifPrix </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>tref</em>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>ref</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>tprix</em>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>nvPrix</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int *&#160;</td>
+          <td class="paramname"><em>tlog</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Modifie le prix d'un produit. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">tref</td><td>Le tableau des références </td></tr>
+    <tr><td class="paramname">ref</td><td>référence du produit à modifier </td></tr>
+    <tr><td class="paramname">tprix</td><td>Le tableau des prix </td></tr>
+    <tr><td class="paramname">nvPrix</td><td>nouveau prix du produit </td></tr>
+    <tr><td class="paramname">tlog</td><td>Le nombre de produit dans le tableau (taille logique) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="af180ba8d3aacf1a47c1c2fbed0cb22b5" name="af180ba8d3aacf1a47c1c2fbed0cb22b5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af180ba8d3aacf1a47c1c2fbed0cb22b5">&#9670;&#160;</a></span>ModifSeuil()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ModifSeuil </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>tref</em>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>tseuil</em>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>nvSeuil</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>rProd</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>tlog</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Modifie le seuil d'un produit. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">tref</td><td>tableau des references </td></tr>
+    <tr><td class="paramname">tseuil</td><td>tableau des seuils </td></tr>
+    <tr><td class="paramname">nvSeuil</td><td>nouveau seuil du produit </td></tr>
+    <tr><td class="paramname">rProd</td><td>reference du produit dont on veux modifier le seuil </td></tr>
+    <tr><td class="paramname">tlog</td><td>longueur du tableau </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a53f26fbf53de8dffb5e5bc22ea05338b" name="a53f26fbf53de8dffb5e5bc22ea05338b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a53f26fbf53de8dffb5e5bc22ea05338b">&#9670;&#160;</a></span>RechTab()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int RechTab </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>tab</em>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>tlog</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>val</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Recherche un élément dans un tableau. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">tab</td><td>Le tableau dans lequel on recherche l'élément </td></tr>
+    <tr><td class="paramname">tlog</td><td>La taille logique du tableau </td></tr>
+    <tr><td class="paramname">val</td><td>La valeur de l'élément à rechercher </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>L'indice de l'élément si il est trouvé, -1 sinon </dd></dl>
+
+</div>
+</div>
+<a id="a4b1dd9a11f6b9dac96af1fa675d59dc8" name="a4b1dd9a11f6b9dac96af1fa675d59dc8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b1dd9a11f6b9dac96af1fa675d59dc8">&#9670;&#160;</a></span>Suppr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Suppr </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>tref</em>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>tqte</em>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>tprix</em>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>tseuil</em>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int *&#160;</td>
+          <td class="paramname"><em>tlog</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>rProd</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Supprime un produit du tableau. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">tref</td><td>tableau des references </td></tr>
+    <tr><td class="paramname">tqte</td><td>tableau des quantites </td></tr>
+    <tr><td class="paramname">tprix</td><td>tableau des prix </td></tr>
+    <tr><td class="paramname">tseuil</td><td>tableau des seuils </td></tr>
+    <tr><td class="paramname">tlog</td><td>longueur du tableau </td></tr>
+    <tr><td class="paramname">rProd</td><td>reference du produit a supprimer </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a991139d66c70424db985b6ac8382bf16" name="a991139d66c70424db985b6ac8382bf16"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a991139d66c70424db985b6ac8382bf16">&#9670;&#160;</a></span>verifQte()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int verifQte </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>tqte</em>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>qteCmd</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>i</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Vérifie si la quantité demandée est disponible. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">tqte</td><td>tableau des quantités </td></tr>
+    <tr><td class="paramname">qteCmd</td><td>quantité demandée </td></tr>
+    <tr><td class="paramname">i</td><td>l'indice du produit à vérifier </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>0 si la quantité est disponible, -2 sinon </dd></dl>
+
+</div>
+</div>
+<a id="acce5cbde735e8cd5d8b52ba2b335ca99" name="acce5cbde735e8cd5d8b52ba2b335ca99"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acce5cbde735e8cd5d8b52ba2b335ca99">&#9670;&#160;</a></span>verifSeuil()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int verifSeuil </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>tqte</em>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>tseuil</em>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>i</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Vérifie si une commande peut être honorée en fonction du seuil. </p>
+<dl class="params"><dt>Paramètres</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">tqte</td><td>Le tableau des quantités </td></tr>
+    <tr><td class="paramname">tseuil</td><td>Le tableau des seuils </td></tr>
+    <tr><td class="paramname">i</td><td>L'indice du produit à vérifier </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Renvoie</dt><dd>1 si le produit peut être honoré, 0 sinon </dd></dl>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Généré par&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

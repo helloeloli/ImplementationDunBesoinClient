@@ -1,0 +1,84 @@
+\doxysection{Référence du fichier source/fichier.h}
+\hypertarget{fichier_8h}{}\label{fichier_8h}\index{source/fichier.h@{source/fichier.h}}
+
+
+Fonctions de gestion de fichiers pour les produits.  
+
+
+Ce graphe montre quels fichiers incluent directement ou indirectement ce fichier \+:
+% FIG 0
+\doxysubsubsection*{Fonctions}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{fichier_8h_a73ce15d54b43f8bc3b51be2039bc0f07}{sauvegarde\+Fichier}} (int tref\mbox{[}$\,$\mbox{]}, int tqte\mbox{[}$\,$\mbox{]}, float tprix\mbox{[}$\,$\mbox{]}, int tseuil\mbox{[}$\,$\mbox{]}, int tlog)
+\begin{DoxyCompactList}\small\item\em Sauvegarde les données des produits dans un fichier texte. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{fichier_8h_a31e1583fcc707c0cf2feb3d5a322a0ce}{chargement\+Fichier}} (int tref\mbox{[}$\,$\mbox{]}, int tqte\mbox{[}$\,$\mbox{]}, float tprix\mbox{[}$\,$\mbox{]}, int tseuil\mbox{[}$\,$\mbox{]}, int tmax)
+\begin{DoxyCompactList}\small\item\em Charge les données des produits depuis un fichier texte. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Description détaillée}
+Fonctions de gestion de fichiers pour les produits. 
+
+Ce fichier contient les déclarations des fonctions permettant de sauvegarder et de charger les données des produits depuis et vers un fichier texte.
+
+\begin{DoxyAuthor}{Auteur}
+Elora LIAGRE \& Shreya ANGIA 
+\end{DoxyAuthor}
+\begin{DoxyDate}{Date}
+Octobre 2025 
+\end{DoxyDate}
+
+
+\doxysubsection{Documentation des fonctions}
+\Hypertarget{fichier_8h_a31e1583fcc707c0cf2feb3d5a322a0ce}\label{fichier_8h_a31e1583fcc707c0cf2feb3d5a322a0ce} 
+\index{fichier.h@{fichier.h}!chargementFichier@{chargementFichier}}
+\index{chargementFichier@{chargementFichier}!fichier.h@{fichier.h}}
+\doxysubsubsection{\texorpdfstring{chargementFichier()}{chargementFichier()}}
+{\footnotesize\ttfamily int chargement\+Fichier (\begin{DoxyParamCaption}\item[{int}]{tref\mbox{[}$\,$\mbox{]},  }\item[{int}]{tqte\mbox{[}$\,$\mbox{]},  }\item[{float}]{tprix\mbox{[}$\,$\mbox{]},  }\item[{int}]{tseuil\mbox{[}$\,$\mbox{]},  }\item[{int}]{tmax }\end{DoxyParamCaption})}
+
+
+
+Charge les données des produits depuis un fichier texte. 
+
+
+\begin{DoxyParams}{Paramètres}
+{\em tref} & Le tableau des références \\
+\hline
+{\em tqte} & Le tableau des quantités \\
+\hline
+{\em tprix} & Le tableau des prix \\
+\hline
+{\em tseuil} & Le tableau des seuils \\
+\hline
+{\em tmax} & La taille maximale du tableau (capacité) \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Renvoie}
+La taille logique du tableau (nombre de produits chargés), -\/1 en cas d\textquotesingle{}erreur, -\/2 si le tableau est plein 
+\end{DoxyReturn}
+\Hypertarget{fichier_8h_a73ce15d54b43f8bc3b51be2039bc0f07}\label{fichier_8h_a73ce15d54b43f8bc3b51be2039bc0f07} 
+\index{fichier.h@{fichier.h}!sauvegardeFichier@{sauvegardeFichier}}
+\index{sauvegardeFichier@{sauvegardeFichier}!fichier.h@{fichier.h}}
+\doxysubsubsection{\texorpdfstring{sauvegardeFichier()}{sauvegardeFichier()}}
+{\footnotesize\ttfamily int sauvegarde\+Fichier (\begin{DoxyParamCaption}\item[{int}]{tref\mbox{[}$\,$\mbox{]},  }\item[{int}]{tqte\mbox{[}$\,$\mbox{]},  }\item[{float}]{tprix\mbox{[}$\,$\mbox{]},  }\item[{int}]{tseuil\mbox{[}$\,$\mbox{]},  }\item[{int}]{tlog }\end{DoxyParamCaption})}
+
+
+
+Sauvegarde les données des produits dans un fichier texte. 
+
+
+\begin{DoxyParams}{Paramètres}
+{\em tref} & Le tableau des références \\
+\hline
+{\em tqte} & Le tableau des quantités \\
+\hline
+{\em tprix} & Le tableau des prix \\
+\hline
+{\em tseuil} & Le tableau des seuils \\
+\hline
+{\em tlog} & La taille logique du tableau (nombre de produits) \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Renvoie}
+1 si la sauvegarde a réussi, -\/1 en cas d\textquotesingle{}erreur 
+\end{DoxyReturn}

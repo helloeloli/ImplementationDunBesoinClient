@@ -1,0 +1,125 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>SAE 1.01 : Implémentation d&#39;un besoin client:  Fichier source de source/globale.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">SAE 1.01 : Implémentation d&#39;un besoin client
+   </div>
+   <div id="projectbrief">L&#39;objectif de cette SAÉ est de fournir une application qui permet de gérer le stock</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Recherche');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Chargement...</div>
+<div class="SRStatus" id="Searching">Recherche...</div>
+<div class="SRStatus" id="NoMatches">Aucune correspondance</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_b2f33c71d4aa5e7af42a1ca61ff5af1b.html">source</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="headertitle"><div class="title">globale.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="globale_8h.html">Aller à la documentation de ce fichier.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="keywordtype">void</span> <a class="code hl_function" href="globale_8h.html#a3a4d6f4838a5b4a5c69488a1972c045e">globaleAjoutProduit</a>(<span class="keywordtype">int</span> tref[], <span class="keywordtype">int</span> tqte[], <span class="keywordtype">float</span> tprix[], <span class="keywordtype">int</span> tseuil[], <span class="keywordtype">int</span> *tlog, <span class="keywordtype">int</span> tmax);</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span> </div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span> </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="keywordtype">void</span> <a class="code hl_function" href="globale_8h.html#a5a2594b8512b709216324f4791ee4c18">globaleSuppProduit</a>(<span class="keywordtype">int</span> tref[], <span class="keywordtype">int</span> tqte[], <span class="keywordtype">float</span> tprix[], <span class="keywordtype">int</span> tseuil[], <span class="keywordtype">int</span> *tlog);</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span> </div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="keywordtype">void</span> <a class="code hl_function" href="globale_8h.html#a586da17cda1b8301314f73fa87aa954b">globaleModifPrix</a>(<span class="keywordtype">int</span> tref[], <span class="keywordtype">float</span> tprix[], <span class="keywordtype">int</span> tlog);</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span> </div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span> </div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span><span class="keywordtype">void</span> <a class="code hl_function" href="globale_8h.html#a545d280b7a06030cb92d1f090a84b091">globaleModifSeuil</a>(<span class="keywordtype">int</span> tref[], <span class="keywordtype">int</span> tseuil[], <span class="keywordtype">int</span> tlog);</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span> </div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span> </div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span><span class="keywordtype">void</span> <a class="code hl_function" href="globale_8h.html#ab27695ae50ee7878e0c0c8d98407e4bb">globaleCommande</a>(<span class="keywordtype">int</span> tref[], <span class="keywordtype">int</span> tqte[], <span class="keywordtype">int</span> *tlog);</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span> </div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span><span class="keywordtype">void</span> <a class="code hl_function" href="globale_8h.html#ab62d1c016c53fcb5b589d42d3a66191c">globaleAff1Produit</a>(<span class="keywordtype">int</span> tref[], <span class="keywordtype">int</span> tqte[], <span class="keywordtype">float</span> tprix[], <span class="keywordtype">int</span> tseuil[], <span class="keywordtype">int</span> tlog);</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span> </div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span> </div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span><span class="keywordtype">void</span> <a class="code hl_function" href="globale_8h.html#ab75f25ab4c80e23cd4464c711fe8e26e">globaleDevis</a>(<span class="keywordtype">int</span> tref[], <span class="keywordtype">int</span> tqte[], <span class="keywordtype">float</span> tprix[], <span class="keywordtype">int</span> tlog, <span class="keywordtype">int</span> trefCmd[], <span class="keywordtype">int</span> tqteCmd[], <span class="keywordtype">float</span> tprixCmd[], <span class="keywordtype">int</span> tlogCmd);</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span> </div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span> </div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span><span class="keywordtype">void</span> <a class="code hl_function" href="globale_8h.html#acab59be0a96e0be36048dfa7a6e915ba">fGlobale</a>(<span class="keywordtype">void</span>);</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span> </div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span> </div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span> </div>
+<div class="ttc" id="aglobale_8h_html_a3a4d6f4838a5b4a5c69488a1972c045e"><div class="ttname"><a href="globale_8h.html#a3a4d6f4838a5b4a5c69488a1972c045e">globaleAjoutProduit</a></div><div class="ttdeci">void globaleAjoutProduit(int tref[], int tqte[], float tprix[], int tseuil[], int *tlog, int tmax)</div><div class="ttdoc">teste les valeurs et ajoute un produit dans les tableaux</div><div class="ttdef"><b>Definition</b> globale.c:7</div></div>
+<div class="ttc" id="aglobale_8h_html_a545d280b7a06030cb92d1f090a84b091"><div class="ttname"><a href="globale_8h.html#a545d280b7a06030cb92d1f090a84b091">globaleModifSeuil</a></div><div class="ttdeci">void globaleModifSeuil(int tref[], int tseuil[], int tlog)</div><div class="ttdoc">teste les valeurs et modifie le seuil d'un produit dans le tableau seuil</div><div class="ttdef"><b>Definition</b> globale.c:79</div></div>
+<div class="ttc" id="aglobale_8h_html_a586da17cda1b8301314f73fa87aa954b"><div class="ttname"><a href="globale_8h.html#a586da17cda1b8301314f73fa87aa954b">globaleModifPrix</a></div><div class="ttdeci">void globaleModifPrix(int tref[], float tprix[], int tlog)</div><div class="ttdoc">teste les valeurs et modifie le seuil d'un produit dans le tableau seuil</div><div class="ttdef"><b>Definition</b> globale.c:105</div></div>
+<div class="ttc" id="aglobale_8h_html_a5a2594b8512b709216324f4791ee4c18"><div class="ttname"><a href="globale_8h.html#a5a2594b8512b709216324f4791ee4c18">globaleSuppProduit</a></div><div class="ttdeci">void globaleSuppProduit(int tref[], int tqte[], float tprix[], int tseuil[], int *tlog)</div><div class="ttdoc">teste les valeurs et supprime un produit des tableaux</div><div class="ttdef"><b>Definition</b> globale.c:62</div></div>
+<div class="ttc" id="aglobale_8h_html_ab27695ae50ee7878e0c0c8d98407e4bb"><div class="ttname"><a href="globale_8h.html#ab27695ae50ee7878e0c0c8d98407e4bb">globaleCommande</a></div><div class="ttdeci">void globaleCommande(int tref[], int tqte[], int *tlog)</div><div class="ttdoc">Gestion d'une commande.</div><div class="ttdef"><b>Definition</b> globale.c:133</div></div>
+<div class="ttc" id="aglobale_8h_html_ab62d1c016c53fcb5b589d42d3a66191c"><div class="ttname"><a href="globale_8h.html#ab62d1c016c53fcb5b589d42d3a66191c">globaleAff1Produit</a></div><div class="ttdeci">void globaleAff1Produit(int tref[], int tqte[], float tprix[], int tseuil[], int tlog)</div><div class="ttdoc">Affiche un produit spécifique en fonction de sa référence.</div><div class="ttdef"><b>Definition</b> globale.c:190</div></div>
+<div class="ttc" id="aglobale_8h_html_ab75f25ab4c80e23cd4464c711fe8e26e"><div class="ttname"><a href="globale_8h.html#ab75f25ab4c80e23cd4464c711fe8e26e">globaleDevis</a></div><div class="ttdeci">void globaleDevis(int tref[], int tqte[], float tprix[], int tlog, int trefCmd[], int tqteCmd[], float tprixCmd[], int tlogCmd)</div><div class="ttdoc">Fonction de gestion d'un devis.</div><div class="ttdef"><b>Definition</b> globale.c:207</div></div>
+<div class="ttc" id="aglobale_8h_html_acab59be0a96e0be36048dfa7a6e915ba"><div class="ttname"><a href="globale_8h.html#acab59be0a96e0be36048dfa7a6e915ba">fGlobale</a></div><div class="ttdeci">void fGlobale(void)</div><div class="ttdoc">Fonction principale de gestion du choix de l'utilisateur et qui gère appelles toutes les fonctionnali...</div><div class="ttdef"><b>Definition</b> globale.c:270</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Généré par&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

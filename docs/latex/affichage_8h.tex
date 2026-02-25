@@ -1,0 +1,165 @@
+\doxysection{Référence du fichier source/affichage.h}
+\hypertarget{affichage_8h}{}\label{affichage_8h}\index{source/affichage.h@{source/affichage.h}}
+
+
+Fontions d\textquotesingle{}affichage des produits et du menu.  
+
+
+Ce graphe montre quels fichiers incluent directement ou indirectement ce fichier \+:
+% FIG 0
+\doxysubsubsection*{Fonctions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{affichage_8h_a9ab4eb98c1d82764e15dc4185b4f8c5a}{affichage\+Menu}} (void)
+\begin{DoxyCompactList}\small\item\em Affiche le menu de l\textquotesingle{}application. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{affichage_8h_ad81ab5dbbcd80e69e874446a277e1b67}{Choix}} (void)
+\begin{DoxyCompactList}\small\item\em Affiche le menu de l\textquotesingle{}application et récupère le choix de l\textquotesingle{}utilisateur. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{affichage_8h_a6e86760ed8a7757d6b9f21172cc50233}{faffichageP}} (int tref\mbox{[}$\,$\mbox{]}, int tqte\mbox{[}$\,$\mbox{]}, float tprix\mbox{[}$\,$\mbox{]}, int tseuil\mbox{[}$\,$\mbox{]}, int tlog)
+\begin{DoxyCompactList}\small\item\em Affiche les stocks complets. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{affichage_8h_afcb6cf0e928512f0526b68bb135d88b0}{affich\+Rupture\+Stock}} (int tref\mbox{[}$\,$\mbox{]}, int tqte\mbox{[}$\,$\mbox{]}, float tprix\mbox{[}$\,$\mbox{]}, int tseuil\mbox{[}$\,$\mbox{]}, int tlog)
+\begin{DoxyCompactList}\small\item\em Affiche les livres en risque de rupture de stock. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{affichage_8h_ab34067083584bef7957be88a86da9ffb}{affich1\+Arti}} (int tref\mbox{[}$\,$\mbox{]}, int tqte\mbox{[}$\,$\mbox{]}, float tprix\mbox{[}$\,$\mbox{]}, int tseuil\mbox{[}$\,$\mbox{]}, int tlog, int ref)
+\begin{DoxyCompactList}\small\item\em Affiche un produit spécifique en fonction de sa référence. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{affichage_8h_ab333ae152db70ddfd4688defb374892e}{affich\+Devis}} (int tref\+Cmd\mbox{[}$\,$\mbox{]}, int tqte\+Cmd\mbox{[}$\,$\mbox{]}, float tprix\+Cmd\mbox{[}$\,$\mbox{]}, float montant, int tlog\+Cmd)
+\begin{DoxyCompactList}\small\item\em Affiche le devis d\textquotesingle{}une commande. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Description détaillée}
+Fontions d\textquotesingle{}affichage des produits et du menu. 
+
+\begin{DoxyAuthor}{Auteur}
+Elora LIAGRE \& Shreya ANGIA 
+\end{DoxyAuthor}
+\begin{DoxyDate}{Date}
+Octobre 2025 
+\end{DoxyDate}
+
+
+\doxysubsection{Documentation des fonctions}
+\Hypertarget{affichage_8h_ab34067083584bef7957be88a86da9ffb}\label{affichage_8h_ab34067083584bef7957be88a86da9ffb} 
+\index{affichage.h@{affichage.h}!affich1Arti@{affich1Arti}}
+\index{affich1Arti@{affich1Arti}!affichage.h@{affichage.h}}
+\doxysubsubsection{\texorpdfstring{affich1Arti()}{affich1Arti()}}
+{\footnotesize\ttfamily void affich1\+Arti (\begin{DoxyParamCaption}\item[{int}]{tref\mbox{[}$\,$\mbox{]},  }\item[{int}]{tqte\mbox{[}$\,$\mbox{]},  }\item[{float}]{tprix\mbox{[}$\,$\mbox{]},  }\item[{int}]{tseuil\mbox{[}$\,$\mbox{]},  }\item[{int}]{tlog,  }\item[{int}]{ref }\end{DoxyParamCaption})}
+
+
+
+Affiche un produit spécifique en fonction de sa référence. 
+
+
+\begin{DoxyParams}{Paramètres}
+{\em tref} & tableau des références \\
+\hline
+{\em tqte} & tableau des quantités \\
+\hline
+{\em tprix} & tableau des prix \\
+\hline
+{\em tseuil} & tableau des seuils de sécurité \\
+\hline
+{\em tlog} & longueur du tableau (taille logique) \\
+\hline
+{\em ref} & référence du produit à afficher \\
+\hline
+\end{DoxyParams}
+\Hypertarget{affichage_8h_a9ab4eb98c1d82764e15dc4185b4f8c5a}\label{affichage_8h_a9ab4eb98c1d82764e15dc4185b4f8c5a} 
+\index{affichage.h@{affichage.h}!affichageMenu@{affichageMenu}}
+\index{affichageMenu@{affichageMenu}!affichage.h@{affichage.h}}
+\doxysubsubsection{\texorpdfstring{affichageMenu()}{affichageMenu()}}
+{\footnotesize\ttfamily void affichage\+Menu (\begin{DoxyParamCaption}\item[{void}]{ }\end{DoxyParamCaption})}
+
+
+
+Affiche le menu de l\textquotesingle{}application. 
+
+Affiche le menu de l\textquotesingle{}application avec les différentes options \+:
+\begin{DoxyItemize}
+\item Quitter l\textquotesingle{}application
+\item Ajouter un produit
+\item Supprimer un produit
+\item Modifier le seuil de sécurité d\textquotesingle{}un produit
+\item Modifier le prix d\textquotesingle{}un produit
+\item Affichage des stocks complets
+\item Affichage des stocks en risque de rupture
+\item Passer une commande 
+\end{DoxyItemize}\Hypertarget{affichage_8h_ab333ae152db70ddfd4688defb374892e}\label{affichage_8h_ab333ae152db70ddfd4688defb374892e} 
+\index{affichage.h@{affichage.h}!affichDevis@{affichDevis}}
+\index{affichDevis@{affichDevis}!affichage.h@{affichage.h}}
+\doxysubsubsection{\texorpdfstring{affichDevis()}{affichDevis()}}
+{\footnotesize\ttfamily void affich\+Devis (\begin{DoxyParamCaption}\item[{int}]{tref\+Cmd\mbox{[}$\,$\mbox{]},  }\item[{int}]{tqte\+Cmd\mbox{[}$\,$\mbox{]},  }\item[{float}]{tprix\+Cmd\mbox{[}$\,$\mbox{]},  }\item[{float}]{montant,  }\item[{int}]{tlog\+Cmd }\end{DoxyParamCaption})}
+
+
+
+Affiche le devis d\textquotesingle{}une commande. 
+
+
+\begin{DoxyParams}{Paramètres}
+{\em tref\+Cmd} & tableau des references des produits commandés \\
+\hline
+{\em tqte\+Cmd} & tableau des quantités des produits commandés \\
+\hline
+{\em tprix\+Cmd} & tableau des montants des produits commandés \\
+\hline
+{\em montant} & le montant total de la commande \\
+\hline
+{\em tlog\+Cmd} & longueur du tableau des commandes (taille logique) \\
+\hline
+\end{DoxyParams}
+\Hypertarget{affichage_8h_afcb6cf0e928512f0526b68bb135d88b0}\label{affichage_8h_afcb6cf0e928512f0526b68bb135d88b0} 
+\index{affichage.h@{affichage.h}!affichRuptureStock@{affichRuptureStock}}
+\index{affichRuptureStock@{affichRuptureStock}!affichage.h@{affichage.h}}
+\doxysubsubsection{\texorpdfstring{affichRuptureStock()}{affichRuptureStock()}}
+{\footnotesize\ttfamily void affich\+Rupture\+Stock (\begin{DoxyParamCaption}\item[{int}]{tref\mbox{[}$\,$\mbox{]},  }\item[{int}]{tqte\mbox{[}$\,$\mbox{]},  }\item[{float}]{tprix\mbox{[}$\,$\mbox{]},  }\item[{int}]{tseuil\mbox{[}$\,$\mbox{]},  }\item[{int}]{tlog }\end{DoxyParamCaption})}
+
+
+
+Affiche les livres en risque de rupture de stock. 
+
+
+\begin{DoxyParams}{Paramètres}
+{\em tref} & tableau des références \\
+\hline
+{\em tqte} & tableau des quantités \\
+\hline
+{\em tprix} & tableau des prix \\
+\hline
+{\em tseuil} & tableau des seuils de sécurité \\
+\hline
+{\em tlog} & longueur du tableau (taille logique) \\
+\hline
+\end{DoxyParams}
+\Hypertarget{affichage_8h_ad81ab5dbbcd80e69e874446a277e1b67}\label{affichage_8h_ad81ab5dbbcd80e69e874446a277e1b67} 
+\index{affichage.h@{affichage.h}!Choix@{Choix}}
+\index{Choix@{Choix}!affichage.h@{affichage.h}}
+\doxysubsubsection{\texorpdfstring{Choix()}{Choix()}}
+{\footnotesize\ttfamily int Choix (\begin{DoxyParamCaption}\item[{void}]{ }\end{DoxyParamCaption})}
+
+
+
+Affiche le menu de l\textquotesingle{}application et récupère le choix de l\textquotesingle{}utilisateur. 
+
+\begin{DoxyReturn}{Renvoie}
+Le choix de l\textquotesingle{}utilisateur 
+\end{DoxyReturn}
+\Hypertarget{affichage_8h_a6e86760ed8a7757d6b9f21172cc50233}\label{affichage_8h_a6e86760ed8a7757d6b9f21172cc50233} 
+\index{affichage.h@{affichage.h}!faffichageP@{faffichageP}}
+\index{faffichageP@{faffichageP}!affichage.h@{affichage.h}}
+\doxysubsubsection{\texorpdfstring{faffichageP()}{faffichageP()}}
+{\footnotesize\ttfamily void faffichageP (\begin{DoxyParamCaption}\item[{int}]{tref\mbox{[}$\,$\mbox{]},  }\item[{int}]{tqte\mbox{[}$\,$\mbox{]},  }\item[{float}]{tprix\mbox{[}$\,$\mbox{]},  }\item[{int}]{tseuil\mbox{[}$\,$\mbox{]},  }\item[{int}]{tlog }\end{DoxyParamCaption})}
+
+
+
+Affiche les stocks complets. 
+
+
+\begin{DoxyParams}{Paramètres}
+{\em tref} & tableau des references \\
+\hline
+{\em tqte} & tableau des quantites \\
+\hline
+{\em tprix} & tableau des prix \\
+\hline
+{\em tseuil} & tableau des seuils \\
+\hline
+{\em tlog} & longueur du tableau (taille logique) \\
+\hline
+\end{DoxyParams}
